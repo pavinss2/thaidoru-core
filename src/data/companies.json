@@ -146,14 +146,14 @@
     "name": "Atelier",
     "country": "Korea",
     "status": "active",
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/company_atelier.webp",
     "sns": [
       {
         "platform": "x",
         "url": "https://x.com/liveatelier_co",
         "current_handle": "liveatelier_co",
-        "profile_id": null,
-        "avatar_url": null
+        "profile_id": "1433025910588915718",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1992574795641405440/Phbe7v68_400x400.png"
       }
     ],
     "website_url": null
@@ -180,14 +180,14 @@
     "name": "Sooso Ent",
     "country": "Korea",
     "status": "active",
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/company_sooso-ent.webp",
     "sns": [
       {
         "platform": "x",
         "url": "https://x.com/soosoent",
         "current_handle": "soosoent",
-        "profile_id": null,
-        "avatar_url": null
+        "profile_id": "1896135120614240256",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1897333114512531458/HH6ZwUDp_400x400.jpg"
       }
     ],
     "website_url": null
