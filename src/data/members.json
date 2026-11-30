@@ -6882,32 +6882,34 @@
     "stage_name": "Negi",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/negi.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1723239087291961344",
         "current_handle": "KISEO_NEGI",
         "url": "https://x.com/KISEO_NEGI",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2124141609306804224/iaPUiHKx_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2124141609306804224/iaPUiHKx_400x400.jpg"
   },
   {
     "id": "zero-kiseo",
     "stage_name": "Zero",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/zero-kiseo.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1679837584946765824",
         "current_handle": "KISEO_ZERO",
         "url": "https://x.com/KISEO_ZERO",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2124151574427832320/VJUBtLrR_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2124151574427832320/VJUBtLrR_400x400.jpg"
   },
   {
     "id": "haruna",
@@ -6930,16 +6932,17 @@
     "stage_name": "Hina",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/hina.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1929540365608169472",
         "current_handle": "ioona_HINA",
         "url": "https://x.com/ioona_HINA",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2087905086110666752/viaatcPH_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2087905086110666752/viaatcPH_400x400.jpg"
   },
   {
     "id": "matsu",
@@ -6979,16 +6982,17 @@
     "stage_name": "Rose",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/rose.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1746442683734990848",
         "current_handle": "ROSE_MEMORIA",
         "url": "https://x.com/ROSE_MEMORIA",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2070515385322119168/bKfEAq5U_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2070515385322119168/bKfEAq5U_400x400.jpg"
   },
   {
     "id": "hiah",
@@ -7044,16 +7048,17 @@
     "stage_name": "Rai",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/rai.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1950517932037165056",
         "current_handle": "Nekiru_RAI",
         "url": "https://x.com/Nekiru_RAI",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127035021928357888/3b2lyo73_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2127035021928357888/3b2lyo73_400x400.jpg"
   },
   {
     "id": "yuzu",
@@ -7093,16 +7098,17 @@
     "stage_name": "Luka",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/luka.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1767593465914036224",
         "current_handle": "NoLimit_7uka",
         "url": "https://x.com/NoLimit_7uka",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2058860005584171008/lK0un6Go_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2058860005584171008/lK0un6Go_400x400.jpg"
   },
   {
     "id": "yuriko",
@@ -7143,48 +7149,51 @@
     "stage_name": "Riyu",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/riyu.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1884237962608795652",
         "current_handle": "solanin_riyu",
         "url": "https://x.com/solanin_riyu",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2066146375763632128/qfvVuHxP_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2066146375763632128/qfvVuHxP_400x400.jpg"
   },
   {
     "id": "ruby-solanin",
     "stage_name": "Ruby ♦️",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/ruby-solanin.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1870454865446498304",
         "current_handle": "solanin_ruby",
         "url": "https://x.com/solanin_ruby",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2066146381459591169/Vl0w2z2I_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2066146381459591169/Vl0w2z2I_400x400.jpg"
   },
   {
     "id": "soha",
     "stage_name": "Soha",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/soha.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "883540832510279680",
         "current_handle": "Nekiru_SOHA",
         "url": "https://x.com/Nekiru_SOHA",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127028102006259712/XRI282L-_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2127028102006259712/XRI282L-_400x400.jpg"
   },
   {
     "id": "ever",
@@ -7224,31 +7233,33 @@
     "stage_name": "Shampu",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/shampu.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1855322285823111168",
         "current_handle": "H7KD_shampu",
         "url": "https://x.com/H7KD_shampu",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2075001967743803392/IW3EZ_kS_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2075001967743803392/IW3EZ_kS_400x400.jpg"
   },
   {
     "id": "riko-h7kd",
     "stage_name": "Riko 🐣",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/riko-h7kd.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1656659794525302789",
         "current_handle": "H7KD_riko",
         "url": "https://x.com/H7KD_riko",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2075076253653270528/sCYMVinN_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2075076253653270528/sCYMVinN_400x400.jpg"
   }
 ]
