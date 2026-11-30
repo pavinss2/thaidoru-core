@@ -2,12 +2,34 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { downloadAndOptimizeImage } from './lib/avatar-image.js';
+import { lookupXAccount } from './lib/x-lookup.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '../..');
 const DATA_DIR = path.join(ROOT_DIR, 'src/data');
 const ASSETS_DIR = path.join(ROOT_DIR, 'assets/avatars');
+
+// --orgs-only: only agency + group avatars (the "Build Group & Agency Avatars"
+// workflow). Members have their own jobs (refresh-x-avatars).
+const ORGS_ONLY = process.argv.includes('--orgs-only');
+
+/**
+ * An agency/group X entry with a handle but no avatar URL yet: look the
+ * account up (free FxTwitter API) and save its avatar URL + profile ID.
+ */
+async function fillXAvatar(label: string, sns: any[]): Promise<void> {
+  const x = sns.find((s: any) => s.platform === 'x');
+  if (!x || x.avatar_url || !(x.current_handle || x.url)) return;
+  const { account, notes } = await lookupXAccount({ profileId: x.profile_id, handle: x.current_handle || x.url });
+  if (!account) {
+    console.log(`  [${label}] X lookup failed: ${notes.join('; ')}`);
+    return;
+  }
+  x.avatar_url = account.avatarUrl;
+  x.current_handle = account.handle;
+  if (account.id && !x.profile_id) x.profile_id = account.id;
+}
 
 async function main() {
   console.log('--- Starting Permanent Avatar Caching Pipeline ---');
@@ -33,6 +55,7 @@ async function main() {
       continue;
     }
 
+    await fillXAvatar(`Company: ${c.name}`, c.sns);
     const avatarUrl = c.sns.find((s: any) => s.avatar_url)?.avatar_url;
     if (avatarUrl) {
       console.log(`  [Company: ${c.name}] Downloading & converting to WebP...`);
@@ -52,7 +75,7 @@ async function main() {
     const outputPath = path.join(ASSETS_DIR, `group_${g.id}.webp`);
     const relPath = `assets/avatars/group_${g.id}.webp`;
 
-    // Find avatar URL
+    if (!fs.existsSync(outputPath)) await fillXAvatar(`Group: ${g.name}`, g.sns);
     const avatarUrl = g.sns.find((s: any) => s.avatar_url)?.avatar_url;
     if (!avatarUrl) {
       console.log(`  [Group: ${g.name}] No avatar URL found.`);
@@ -76,8 +99,8 @@ async function main() {
   }
 
   // 2. Process Member Avatars
-  console.log(`Processing avatars for ${members.length} members...`);
-  for (let i = 0; i < members.length; i++) {
+  if (!ORGS_ONLY) console.log(`Processing avatars for ${members.length} members...`);
+  for (let i = 0; i < (ORGS_ONLY ? 0 : members.length); i++) {
     const m = members[i];
     const outputPath = path.join(ASSETS_DIR, `${m.id}.webp`);
     const relPath = `assets/avatars/${m.id}.webp`;
@@ -109,9 +132,9 @@ async function main() {
     await new Promise(r => setTimeout(r, 50));
   }
 
-  fs.writeFileSync(path.join(DATA_DIR, 'members.json'), JSON.stringify(members, null, 2));
-  fs.writeFileSync(path.join(DATA_DIR, 'groups.json'), JSON.stringify(groups, null, 2));
-  fs.writeFileSync(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2));
+  fs.writeFileSync(path.join(DATA_DIR, 'members.json'), JSON.stringify(members, null, 2) + '\n');
+  fs.writeFileSync(path.join(DATA_DIR, 'groups.json'), JSON.stringify(groups, null, 2) + '\n');
+  fs.writeFileSync(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2) + '\n');
 
   console.log('\n--- Avatar Caching Pipeline Finished ---');
   console.log(`  Newly cached: ${cachedCount}`);

@@ -7260,5 +7260,101 @@
       }
     ],
     "avatar_source_url": "https://pbs.twimg.com/profile_images/2075076253653270528/sCYMVinN_400x400.jpg"
+  },
+  {
+    "id": "neru",
+    "stage_name": "Neru",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "H7KD_neru",
+        "url": "https://x.com/H7KD_neru",
+        "avatar_url": null
+      }
+    ]
+  },
+  {
+    "id": "miyami",
+    "stage_name": "Miyami",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "H7KD_miyami",
+        "url": "https://x.com/H7KD_miyami",
+        "avatar_url": null
+      }
+    ]
+  },
+  {
+    "id": "lemon",
+    "stage_name": "Lemon",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "LEMON_MEMORIA",
+        "url": "https://x.com/LEMON_MEMORIA",
+        "avatar_url": null
+      }
+    ]
+  },
+  {
+    "id": "dia",
+    "stage_name": "Dia",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "DIA_MEMORIA",
+        "url": "https://x.com/DIA_MEMORIA",
+        "avatar_url": null
+      }
+    ]
+  },
+  {
+    "id": "tsubasa",
+    "stage_name": "Tsubasa",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "solanin_tsub2s2",
+        "url": "https://x.com/solanin_tsub2s2",
+        "avatar_url": null
+      }
+    ]
+  },
+  {
+    "id": "hana",
+    "stage_name": "Hana",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "solanin_hana",
+        "url": "https://x.com/solanin_hana",
+        "avatar_url": null
+      }
+    ]
   }
 ]

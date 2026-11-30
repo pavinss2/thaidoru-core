@@ -992,7 +992,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/KAGERERU_OFCL"
+        "url": "https://x.com/KAGERERU_OFCL",
+        "current_handle": "KAGERERU_OFCL",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1013,7 +1016,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/MEMORIA_OFCL"
+        "url": "https://x.com/MEMORIA_OFCL",
+        "current_handle": "MEMORIA_OFCL",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1034,7 +1040,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/H7KD_ofcl"
+        "url": "https://x.com/H7KD_ofcl",
+        "current_handle": "H7KD_ofcl",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1055,7 +1064,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/NoLimit_ofcl"
+        "url": "https://x.com/NoLimit_ofcl",
+        "current_handle": "NoLimit_ofcl",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1076,7 +1088,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/NEKIRU_Official"
+        "url": "https://x.com/NEKIRU_Official",
+        "current_handle": "NEKIRU_Official",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1097,7 +1112,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/KOKOIYA_STAFF"
+        "url": "https://x.com/KOKOIYA_OFCL",
+        "current_handle": "KOKOIYA_OFCL",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1118,7 +1136,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/KISEO_INFO"
+        "url": "https://x.com/KISEO_INFO",
+        "current_handle": "KISEO_INFO",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1139,7 +1160,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/Mewrofficial"
+        "url": "https://x.com/Mewrofficial",
+        "current_handle": "Mewrofficial",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1160,7 +1184,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/solanin_info"
+        "url": "https://x.com/solanin_info",
+        "current_handle": "solanin_info",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1181,7 +1208,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/isibipro_22"
+        "url": "https://x.com/isibipro_22",
+        "current_handle": "isibipro_22",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
@@ -1202,7 +1232,10 @@
     "sns": [
       {
         "platform": "x",
-        "url": "https://x.com/ioona_ofcl"
+        "url": "https://x.com/ioona_ofcl",
+        "current_handle": "ioona_ofcl",
+        "profile_id": null,
+        "avatar_url": null
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
