@@ -6826,7 +6826,7 @@
     "stage_name": "Yoru",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/yoru.webp",
     "sns": [
       {
         "platform": "x",
@@ -6835,7 +6835,8 @@
         "url": "https://x.com/H7KD_yoru",
         "avatar_url": "https://pbs.twimg.com/profile_images/2006329792682196993/bsS_HcfG_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2006329792682196993/bsS_HcfG_400x400.jpg"
   },
   {
     "id": "mini",
@@ -6859,7 +6860,7 @@
     "stage_name": "Amu",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/amu.webp",
     "sns": [
       {
         "platform": "x",
@@ -6868,7 +6869,8 @@
         "url": null,
         "avatar_url": "https://pbs.twimg.com/profile_images/2088180564289544192/k2KtBeMB_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2088180564289544192/k2KtBeMB_400x400.jpg"
   },
   {
     "id": "nara",
@@ -6926,7 +6928,7 @@
     "stage_name": "Haruna",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/haruna.webp",
     "sns": [
       {
         "platform": "x",
@@ -6935,7 +6937,8 @@
         "url": "https://x.com/pinkplanet816",
         "avatar_url": "https://pbs.twimg.com/profile_images/2088392140405846016/HdZg75BS_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2088392140405846016/HdZg75BS_400x400.jpg"
   },
   {
     "id": "hina",
@@ -7044,7 +7047,7 @@
     "stage_name": "Neon",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/neon.webp",
     "sns": [
       {
         "platform": "x",
@@ -7053,7 +7056,8 @@
         "url": "https://x.com/Mewro_N3ON",
         "avatar_url": "https://pbs.twimg.com/profile_images/2062841384495894528/gtt0N3dy_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2062841384495894528/gtt0N3dy_400x400.jpg"
   },
   {
     "id": "rai",
