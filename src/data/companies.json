@@ -140,5 +140,38 @@
       }
     ],
     "description": "Thai idol agency founded in 2024."
+  },
+  {
+    "id": "atelier",
+    "name": "Atelier",
+    "country": "Korea",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": []
+  },
+  {
+    "id": "eden",
+    "name": "EDEN",
+    "country": "Korea",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": []
+  },
+  {
+    "id": "sooso-ent",
+    "name": "Sooso Ent",
+    "country": "Korea",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": []
+  },
+  {
+    "id": "individual",
+    "name": "Individual",
+    "country": "Korea",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [],
+    "description": "Independent groups with no agency."
   }
 ]
