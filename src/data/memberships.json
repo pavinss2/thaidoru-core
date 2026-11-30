@@ -3255,13 +3255,15 @@
     "id": "mewro_neon",
     "group_id": "mewro",
     "member_id": "neon",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Pink",
       "hex": "#ff69b4",
       "shade": "Pink"
-    }
+    },
+    "joined_date": null,
+    "end_date": "2026-11-30"
   },
   {
     "id": "nekiru_rai",
