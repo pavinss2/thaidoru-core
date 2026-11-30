@@ -6813,8 +6813,8 @@
       {
         "platform": "x",
         "profile_id": null,
-        "current_handle": "YOiSHOi_RUBY",
-        "url": "https://x.com/YOiSHOi_RUBY",
+        "current_handle": "H7KD_ruby",
+        "url": "https://x.com/H7KD_ruby",
         "avatar_url": null
       }
     ]
@@ -6858,15 +6858,7 @@
     "real_name": {},
     "birthday": {},
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
-    "sns": [
-      {
-        "platform": "x",
-        "profile_id": null,
-        "current_handle": "KISEO_AMU",
-        "url": "https://x.com/KISEO_AMU",
-        "avatar_url": null
-      }
-    ]
+    "sns": []
   },
   {
     "id": "nara",
@@ -6927,8 +6919,8 @@
       {
         "platform": "x",
         "profile_id": null,
-        "current_handle": "kokoiya_haruna",
-        "url": "https://x.com/kokoiya_haruna",
+        "current_handle": "pinkplanet816",
+        "url": "https://x.com/pinkplanet816",
         "avatar_url": null
       }
     ]
@@ -7131,7 +7123,7 @@
   },
   {
     "id": "zero-nolimit",
-    "stage_name": "Zero (NOLiMIT)",
+    "stage_name": "Zero 🔌",
     "real_name": {},
     "birthday": {},
     "avatar_cached_path": "assets/avatars/zero-nolimit.webp",
@@ -7210,5 +7202,53 @@
       }
     ],
     "avatar_source_url": "https://pbs.twimg.com/profile_images/2127094687735693313/iU4j7ScU_400x400.jpg"
+  },
+  {
+    "id": "yoora",
+    "stage_name": "Yoora",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "ioona_YOORA",
+        "url": "https://x.com/ioona_YOORA",
+        "avatar_url": null
+      }
+    ]
+  },
+  {
+    "id": "shampu",
+    "stage_name": "Shampu",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "H7KD_shampu",
+        "url": "https://x.com/H7KD_shampu",
+        "avatar_url": null
+      }
+    ]
+  },
+  {
+    "id": "riko-h7kd",
+    "stage_name": "Riko 🐣",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": null,
+        "current_handle": "H7KD_riko",
+        "url": "https://x.com/H7KD_riko",
+        "avatar_url": null
+      }
+    ]
   }
 ]
