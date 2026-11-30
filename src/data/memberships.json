@@ -3079,49 +3079,53 @@
     "id": "h7kd_ruby-h7kd",
     "group_id": "h7kd",
     "member_id": "ruby-h7kd",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Red",
       "hex": "#e74c3c",
       "shade": "Red"
-    }
+    },
+    "end_date": "2026-06-08"
   },
   {
     "id": "h7kd_yoru",
     "group_id": "h7kd",
     "member_id": "yoru",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Blue",
       "hex": "#3498db",
       "shade": "Blue"
-    }
+    },
+    "end_date": "2026-06-08"
   },
   {
     "id": "kagereru_mini",
     "group_id": "kagereru",
     "member_id": "mini",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Yellow",
       "hex": "#f1c40f",
       "shade": "Yellow"
-    }
+    },
+    "end_date": "2026-10-23"
   },
   {
     "id": "kiseo_amu",
     "group_id": "kiseo",
     "member_id": "amu",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Red",
       "hex": "#e74c3c",
       "shade": "Red"
-    }
+    },
+    "end_date": "2026-09-01"
   },
   {
     "id": "kiseo_nara",
@@ -3163,37 +3167,40 @@
     "id": "kokoiya_haruna",
     "group_id": "kokoiya",
     "member_id": "haruna",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Pink",
       "hex": "#ff69b4",
       "shade": "Pink"
-    }
+    },
+    "end_date": "2026-07-31"
   },
   {
     "id": "kokoiya_hina",
     "group_id": "kokoiya",
     "member_id": "hina",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Blue",
       "hex": "#3498db",
       "shade": "Blue"
-    }
+    },
+    "end_date": "2026-08-31"
   },
   {
     "id": "kokoiya_matsu",
     "group_id": "kokoiya",
     "member_id": "matsu",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Purple",
       "hex": "#9b59b6",
       "shade": "Purple"
-    }
+    },
+    "end_date": "2026-08-31"
   },
   {
     "id": "memoria_coco",
@@ -3373,6 +3380,68 @@
       "name": "Purple",
       "hex": "#9b59b6",
       "shade": "Purple"
+    }
+  },
+  {
+    "id": "ioona_hina",
+    "group_id": "ioona",
+    "member_id": "hina",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    },
+    "joined_date": "2026-09-01"
+  },
+  {
+    "id": "ioona_matsu",
+    "group_id": "ioona",
+    "member_id": "matsu",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
+    },
+    "joined_date": "2026-09-01"
+  },
+  {
+    "id": "ioona_yoora",
+    "group_id": "ioona",
+    "member_id": "yoora",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Pink",
+      "hex": "#ff69b4",
+      "shade": "Pink"
+    }
+  },
+  {
+    "id": "h7kd_shampu",
+    "group_id": "h7kd",
+    "member_id": "shampu",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "h7kd_riko-h7kd",
+    "group_id": "h7kd",
+    "member_id": "riko-h7kd",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Yellow",
+      "hex": "#f1c40f",
+      "shade": "Yellow"
     }
   }
 ]

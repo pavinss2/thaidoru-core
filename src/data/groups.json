@@ -1081,5 +1081,15 @@
     "music_links": {},
     "sns": [],
     "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "ioona",
+    "company_id": "sooso-ent",
+    "name": "ioona",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
   }
 ]
