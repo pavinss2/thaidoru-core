@@ -3452,10 +3452,12 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
-    }
+      "name": "Red",
+      "hex": "#ff000d",
+      "shade": "Red"
+    },
+    "joined_date": null,
+    "end_date": null
   },
   {
     "id": "h7kd_miyami",
@@ -3464,10 +3466,12 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
-    }
+      "name": "Green",
+      "hex": "#009434",
+      "shade": "Green"
+    },
+    "joined_date": null,
+    "end_date": null
   },
   {
     "id": "memoria_lemon",
@@ -3476,10 +3480,12 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
-    }
+      "name": "Yellow",
+      "hex": "#fff70f",
+      "shade": "Yellow"
+    },
+    "joined_date": null,
+    "end_date": null
   },
   {
     "id": "memoria_dia",
@@ -3488,10 +3494,12 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
-    }
+      "name": "Blue",
+      "hex": "#00e9fa",
+      "shade": "Blue"
+    },
+    "joined_date": null,
+    "end_date": null
   },
   {
     "id": "solanin_tsubasa",
@@ -3500,10 +3508,12 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
-    }
+      "name": "White",
+      "hex": "#fcfcfc",
+      "shade": "White"
+    },
+    "joined_date": null,
+    "end_date": null
   },
   {
     "id": "solanin_hana",
@@ -3512,9 +3522,11 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
-    }
+      "name": "Pink",
+      "hex": "#f288d5",
+      "shade": "Pink"
+    },
+    "joined_date": null,
+    "end_date": null
   }
 ]
