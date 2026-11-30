@@ -3073,7 +3073,9 @@
       "name": "White",
       "hex": "#ffffff",
       "shade": "White"
-    }
+    },
+    "joined_date": null,
+    "end_date": null
   },
   {
     "id": "h7kd_ruby-h7kd",
