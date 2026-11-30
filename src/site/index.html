@@ -134,6 +134,37 @@
       justify-content: flex-end;
     }
 
+    /* Thai / Korea mode switch */
+    .mode-toggle {
+      display: inline-flex;
+      padding: 3px;
+      gap: 2px;
+      border-radius: var(--radius-full);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+    }
+    .mode-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border: 0;
+      border-radius: var(--radius-full);
+      background: transparent;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .mode-btn:hover { color: var(--text-primary); }
+    .mode-btn.active {
+      background: var(--accent-blue);
+      color: #fff;
+      box-shadow: var(--shadow-glow);
+    }
+
     .btn-api {
       display: inline-flex;
       align-items: center;
@@ -1765,6 +1796,10 @@
       </a>
 
       <div class="header-actions">
+        <div class="mode-toggle" role="group" aria-label="Country">
+          <button type="button" class="mode-btn" data-mode="thai" aria-pressed="false"><span aria-hidden="true">🇹🇭</span><span>Thai</span></button>
+          <button type="button" class="mode-btn" data-mode="korea" aria-pressed="false"><span aria-hidden="true">🇰🇷</span><span>Korea</span></button>
+        </div>
         <div id="auth-container">
           <button class="btn-auth" id="btn-open-login" onclick="openLoginModal()">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
@@ -2569,8 +2604,26 @@
         companyFilter: [],
         statusFilter: [], // 'active' | 'graduated' (anything not active)
         groupFilter: [],
-        sortBy: 'group'
+        sortBy: 'group',
+        mode: 'thai' // 'thai' | 'korea': only that country's agencies, groups and idols show
       };
+
+      // Country modes. Records without a country are Thai (the original data).
+      const MODES = {
+        thai: { country: 'Thailand', title: 'Thai Underground Idol Directory', subtitle: 'The canonical, schema-validated database and high-performance Edge CDN for Thai underground idols.' },
+        korea: { country: 'Korea', title: 'Korean Underground Idol Directory', subtitle: 'The canonical, schema-validated database and high-performance Edge CDN for Korean underground idols.' },
+      };
+      const MODE_KEY = 'thaidoru_country_mode';
+      try { if (MODES[localStorage.getItem(MODE_KEY)]) state.mode = localStorage.getItem(MODE_KEY); } catch (e) {}
+
+      /** A company or group belongs to the current mode's country. */
+      function inMode(rec) {
+        return (rec?.country || 'Thailand') === MODES[state.mode].country;
+      }
+      /** A member shows when any of their groups is in the current mode. */
+      function memberInMode(m) {
+        return (m.memberships || []).some(ms => inMode(groupMap.get(ms.group_id)));
+      }
 
       // SVG Icons helper
       const ICONS = {
@@ -3762,6 +3815,7 @@
         }
 
         buildIndexes();
+        applyMode();
         refreshFilters();
         bindEvents();
         bindXLinkEvents();
@@ -3779,12 +3833,43 @@
         groupMap = new Map(state.data.groups.map(g => [g.id, g]));
         memberMap = new Map(state.data.members.map(m => [m.id, m]));
 
-        document.getElementById('stat-members').textContent = state.data.members.length;
-        document.getElementById('stat-groups').textContent = state.data.groups.length;
-        document.getElementById('stat-companies').textContent = state.data.companies.length;
-        document.getElementById('count-tab-members').textContent = state.data.members.length;
-        document.getElementById('count-tab-groups').textContent = state.data.groups.length;
-        document.getElementById('count-tab-companies').textContent = state.data.companies.length;
+        updateCounts();
+      }
+
+      function updateCounts() {
+        const members = state.data.members.filter(memberInMode).length;
+        const groups = state.data.groups.filter(inMode).length;
+        const companies = state.data.companies.filter(inMode).length;
+        document.getElementById('stat-members').textContent = members;
+        document.getElementById('stat-groups').textContent = groups;
+        document.getElementById('stat-companies').textContent = companies;
+        document.getElementById('count-tab-members').textContent = members;
+        document.getElementById('count-tab-groups').textContent = groups;
+        document.getElementById('count-tab-companies').textContent = companies;
+      }
+
+      function applyMode() {
+        const mode = MODES[state.mode];
+        document.querySelectorAll('.mode-btn').forEach(btn => {
+          const on = btn.dataset.mode === state.mode;
+          btn.classList.toggle('active', on);
+          btn.setAttribute('aria-pressed', on);
+        });
+        document.querySelector('.hero-title').textContent = mode.title;
+        document.querySelector('.hero-subtitle').textContent = mode.subtitle;
+      }
+
+      function setMode(next) {
+        if (!MODES[next] || next === state.mode) return;
+        state.mode = next;
+        try { localStorage.setItem(MODE_KEY, next); } catch (e) {}
+        // Agency / group picks belong to the other country, so start fresh.
+        state.companyFilter = [];
+        state.groupFilter = [];
+        applyMode();
+        updateCounts();
+        refreshFilters();
+        render();
       }
 
       const CHEVRON_SVG = '<svg class="msf-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>';
@@ -3868,6 +3953,7 @@
       /** One membership against the Agency / Group / Status filters. */
       function membershipMatchesFilters(ms) {
         const g = groupMap.get(ms.group_id);
+        if (!inMode(g)) return false;
         if (state.companyFilter.length && !state.companyFilter.includes(g?.company_id)) return false;
         if (state.groupFilter.length && !state.groupFilter.includes(ms.group_id)) return false;
         if (state.statusFilter.length && !state.statusFilter.includes(ms.status === 'active' ? 'active' : 'graduated')) return false;
@@ -3878,7 +3964,7 @@
         const byName = (a, b) => a.label.localeCompare(b.label);
         filterWidgets.push(createMultiSelect(document.getElementById('company-filter'), {
           label: 'Agencies',
-          getOptions: () => state.data.companies.map(c => ({ value: c.id, label: c.name })).sort(byName),
+          getOptions: () => state.data.companies.filter(inMode).map(c => ({ value: c.id, label: c.name })).sort(byName),
           getSelected: () => state.companyFilter,
           onChange: (next) => { state.companyFilter = next; refreshFilters(); render(); },
         }));
@@ -3893,6 +3979,7 @@
         filterWidgets.push(createMultiSelect(document.getElementById('group-filter'), {
           label: 'Groups',
           getOptions: () => state.data.groups
+            .filter(inMode)
             .filter(g => !state.companyFilter.length || state.companyFilter.includes(g.company_id) || state.groupFilter.includes(g.id))
             .map(g => ({ value: g.id, label: g.name })).sort(byName),
           getSelected: () => state.groupFilter,
@@ -3902,6 +3989,10 @@
       }
 
       function bindEvents() {
+        document.querySelectorAll('.mode-btn').forEach(btn => {
+          btn.addEventListener('click', () => setMode(btn.dataset.mode));
+        });
+
         // Tab switching
         document.querySelectorAll('.tab-btn').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -4386,6 +4477,7 @@
         const query = state.searchQuery;
 
         let filtered = state.data.groups.filter(g => {
+          if (!inMode(g)) return false;
           if (query) {
             const name = g.name.toLowerCase();
             const native = (g.native_name || '').toLowerCase();
@@ -4466,6 +4558,7 @@
         const query = state.searchQuery;
 
         const filtered = state.data.companies.filter(c => {
+          if (!inMode(c)) return false;
           if (query) {
             const name = c.name.toLowerCase();
             const country = (c.country || '').toLowerCase();
