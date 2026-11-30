@@ -981,5 +981,105 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/group_euphonie.webp"
+  },
+  {
+    "id": "kagereru",
+    "company_id": "atelier",
+    "name": "Kagereru",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "memoria",
+    "company_id": "atelier",
+    "name": "MEMORIA",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "h7kd",
+    "company_id": "eden",
+    "name": "H7KD",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "no-limit",
+    "company_id": "eden",
+    "name": "NO LiMIT",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "nekiru",
+    "company_id": "sooso-ent",
+    "name": "Nekiru",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "kokoiya",
+    "company_id": "sooso-ent",
+    "name": "KOKOIYA",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "kiseo",
+    "company_id": "individual",
+    "name": "KISEO",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "mewro",
+    "company_id": "individual",
+    "name": "Mewro",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "solanin",
+    "company_id": "individual",
+    "name": "Solanin",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "22-percent",
+    "company_id": "individual",
+    "name": "22%",
+    "status": "active",
+    "country": "Korea",
+    "music_links": {},
+    "sns": [],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
   }
 ]

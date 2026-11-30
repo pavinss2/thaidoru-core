@@ -3050,5 +3050,329 @@
     },
     "joined_date": "2024-06-20",
     "end_date": "2026-05-30"
+  },
+  {
+    "id": "22-percent_siso",
+    "group_id": "22-percent",
+    "member_id": "siso",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Red",
+      "hex": "#e74c3c",
+      "shade": "Red"
+    }
+  },
+  {
+    "id": "22-percent_yiyo",
+    "group_id": "22-percent",
+    "member_id": "yiyo",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "White",
+      "hex": "#ffffff",
+      "shade": "White"
+    }
+  },
+  {
+    "id": "h7kd_ruby-h7kd",
+    "group_id": "h7kd",
+    "member_id": "ruby-h7kd",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Red",
+      "hex": "#e74c3c",
+      "shade": "Red"
+    }
+  },
+  {
+    "id": "h7kd_yoru",
+    "group_id": "h7kd",
+    "member_id": "yoru",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "kagereru_mini",
+    "group_id": "kagereru",
+    "member_id": "mini",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Yellow",
+      "hex": "#f1c40f",
+      "shade": "Yellow"
+    }
+  },
+  {
+    "id": "kiseo_amu",
+    "group_id": "kiseo",
+    "member_id": "amu",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Red",
+      "hex": "#e74c3c",
+      "shade": "Red"
+    }
+  },
+  {
+    "id": "kiseo_nara",
+    "group_id": "kiseo",
+    "member_id": "nara",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "kiseo_negi",
+    "group_id": "kiseo",
+    "member_id": "negi",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "White",
+      "hex": "#ffffff",
+      "shade": "White"
+    }
+  },
+  {
+    "id": "kiseo_zero-kiseo",
+    "group_id": "kiseo",
+    "member_id": "zero-kiseo",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Green",
+      "hex": "#27ae60",
+      "shade": "Green"
+    }
+  },
+  {
+    "id": "kokoiya_haruna",
+    "group_id": "kokoiya",
+    "member_id": "haruna",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Pink",
+      "hex": "#ff69b4",
+      "shade": "Pink"
+    }
+  },
+  {
+    "id": "kokoiya_hina",
+    "group_id": "kokoiya",
+    "member_id": "hina",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "kokoiya_matsu",
+    "group_id": "kokoiya",
+    "member_id": "matsu",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
+    }
+  },
+  {
+    "id": "memoria_coco",
+    "group_id": "memoria",
+    "member_id": "coco",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Red",
+      "hex": "#e74c3c",
+      "shade": "Red"
+    }
+  },
+  {
+    "id": "memoria_rose",
+    "group_id": "memoria",
+    "member_id": "rose",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
+    }
+  },
+  {
+    "id": "mewro_hiah",
+    "group_id": "mewro",
+    "member_id": "hiah",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
+    }
+  },
+  {
+    "id": "mewro_nabi",
+    "group_id": "mewro",
+    "member_id": "nabi",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "mewro_neon",
+    "group_id": "mewro",
+    "member_id": "neon",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Pink",
+      "hex": "#ff69b4",
+      "shade": "Pink"
+    }
+  },
+  {
+    "id": "nekiru_rai",
+    "group_id": "nekiru",
+    "member_id": "rai",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "White",
+      "hex": "#ffffff",
+      "shade": "White"
+    }
+  },
+  {
+    "id": "nekiru_yuzu",
+    "group_id": "nekiru",
+    "member_id": "yuzu",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Red",
+      "hex": "#e74c3c",
+      "shade": "Red"
+    }
+  },
+  {
+    "id": "no-limit_kuyo",
+    "group_id": "no-limit",
+    "member_id": "kuyo",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Yellow",
+      "hex": "#f1c40f",
+      "shade": "Yellow"
+    }
+  },
+  {
+    "id": "no-limit_luka",
+    "group_id": "no-limit",
+    "member_id": "luka",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "White",
+      "hex": "#ffffff",
+      "shade": "White"
+    }
+  },
+  {
+    "id": "no-limit_yuriko",
+    "group_id": "no-limit",
+    "member_id": "yuriko",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "no-limit_zero-nolimit",
+    "group_id": "no-limit",
+    "member_id": "zero-nolimit",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
+    }
+  },
+  {
+    "id": "solanin_riyu",
+    "group_id": "solanin",
+    "member_id": "riyu",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "solanin_ruby-solanin",
+    "group_id": "solanin",
+    "member_id": "ruby-solanin",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Red",
+      "hex": "#e74c3c",
+      "shade": "Red"
+    }
+  },
+  {
+    "id": "nekiru_soha",
+    "group_id": "nekiru",
+    "member_id": "soha",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
+    }
+  },
+  {
+    "id": "nekiru_ever",
+    "group_id": "nekiru",
+    "member_id": "ever",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
+    }
   }
 ]

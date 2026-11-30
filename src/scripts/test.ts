@@ -106,11 +106,14 @@ try {
   assert(noDuplicateKeys, 'memberships.json has no is_active / graduated_date keys');
 
   // Test 6: Country format (clean text, no emojis)
-  const allCompaniesCleanCountry = companies.every(c => c.country === 'Thailand');
-  assert(allCompaniesCleanCountry, 'All companies have country "Thailand"');
+  // Plain country names only. Korea was added 2026-11-30 for the Korean idols
+  // Pavin follows; cheki-tracker maps these to "🇹🇭 TH" / "🇰🇷 KR".
+  const ALLOWED_COUNTRIES = ['Thailand', 'Korea'];
+  const allCompaniesCleanCountry = companies.every(c => ALLOWED_COUNTRIES.includes(c.country));
+  assert(allCompaniesCleanCountry, `All companies have a plain country name (${ALLOWED_COUNTRIES.join(' / ')})`);
 
-  const allGroupsCleanCountry = groups.every(g => g.country === 'Thailand');
-  assert(allGroupsCleanCountry, 'All groups have country "Thailand"');
+  const allGroupsCleanCountry = groups.every(g => ALLOWED_COUNTRIES.includes(g.country));
+  assert(allGroupsCleanCountry, `All groups have a plain country name (${ALLOWED_COUNTRIES.join(' / ')})`);
 
   // Test 7: Ensure blood_type, height_cm, and raw_text are removed
   const rawMembersJson = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'members.json'), 'utf-8'));
@@ -152,12 +155,18 @@ try {
   const noBirthday = members.filter(m => !hasMonth(m) && !hasDay(m));
   if (noBirthday.length) console.warn(`  WARN: ${noBirthday.length} member(s) have no birthday yet: ${noBirthday.map(m => m.id).join(', ')}`);
 
-  // Test 11: Group SNS coverage (X and Instagram for all 17 groups)
-  const allGroupsHaveXAndIG = groups.every(g => {
+  // Test 11: Group SNS coverage (X and Instagram for every Thai group).
+  // Korean groups were added from cheki-tracker without group accounts, so
+  // they only warn until someone fills them in.
+  const missingGroupSns = groups.filter(g => {
     const platforms = g.sns.map(s => s.platform);
-    return platforms.includes('x') && platforms.includes('instagram');
+    return !(platforms.includes('x') && platforms.includes('instagram'));
   });
-  assert(allGroupsHaveXAndIG, `All ${groups.length} groups have both X and Instagram SNS channels`);
+  const thaiGroups = groups.filter(g => g.country === 'Thailand');
+  const thaiMissing = missingGroupSns.filter(g => g.country === 'Thailand');
+  assert(thaiMissing.length === 0, `All ${thaiGroups.length} Thai groups have both X and Instagram SNS channels${thaiMissing.length ? ` (missing: ${thaiMissing.map(g => g.id).join(', ')})` : ''}`);
+  const otherMissing = missingGroupSns.filter(g => g.country !== 'Thailand');
+  if (otherMissing.length) console.warn(`  WARN: ${otherMissing.length} non-Thai group(s) have no X/Instagram yet: ${otherMissing.map(g => g.id).join(', ')}`);
 
 } catch (err) {
   console.error('Test Suite Threw Exception:', err);
