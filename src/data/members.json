@@ -5440,7 +5440,7 @@
         "profile_id": "1983901590076751872",
         "current_handle": "Sumomo_Mata",
         "url": "https://x.com/Sumomo_Mata",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2080262052594216961/tNtDuN1B_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126935664185032704/OXxI9f4H_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -5462,7 +5462,14 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/mata.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2080262052594216961/tNtDuN1B_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2126935664185032704/OXxI9f4H_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/mata/2026-11-30.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2080262052594216961/tNtDuN1B_400x400.jpg",
+        "archived_at": "2026-11-30"
+      }
+    ]
   },
   {
     "id": "christy",
