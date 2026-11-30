@@ -3081,14 +3081,13 @@
     "id": "h7kd_ruby-h7kd",
     "group_id": "h7kd",
     "member_id": "ruby-h7kd",
-    "status": "graduated",
+    "status": "active",
     "role": "member",
     "color": {
-      "name": "Red",
-      "hex": "#e74c3c",
-      "shade": "Red"
-    },
-    "end_date": "2026-06-08"
+      "name": "Pink",
+      "hex": "#ff69b4",
+      "shade": "Pink"
+    }
   },
   {
     "id": "h7kd_yoru",
@@ -3444,6 +3443,78 @@
       "name": "Yellow",
       "hex": "#f1c40f",
       "shade": "Yellow"
+    }
+  },
+  {
+    "id": "h7kd_neru",
+    "group_id": "h7kd",
+    "member_id": "neru",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "N/A",
+      "hex": "#7f8c8d",
+      "shade": null
+    }
+  },
+  {
+    "id": "h7kd_miyami",
+    "group_id": "h7kd",
+    "member_id": "miyami",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "N/A",
+      "hex": "#7f8c8d",
+      "shade": null
+    }
+  },
+  {
+    "id": "memoria_lemon",
+    "group_id": "memoria",
+    "member_id": "lemon",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "N/A",
+      "hex": "#7f8c8d",
+      "shade": null
+    }
+  },
+  {
+    "id": "memoria_dia",
+    "group_id": "memoria",
+    "member_id": "dia",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "N/A",
+      "hex": "#7f8c8d",
+      "shade": null
+    }
+  },
+  {
+    "id": "solanin_tsubasa",
+    "group_id": "solanin",
+    "member_id": "tsubasa",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "N/A",
+      "hex": "#7f8c8d",
+      "shade": null
+    }
+  },
+  {
+    "id": "solanin_hana",
+    "group_id": "solanin",
+    "member_id": "hana",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "N/A",
+      "hex": "#7f8c8d",
+      "shade": null
     }
   }
 ]
