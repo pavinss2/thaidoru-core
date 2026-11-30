@@ -6775,16 +6775,17 @@
     "stage_name": "Siso",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/siso.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1885923423232409600",
         "current_handle": "2i20_is2bi",
         "url": "https://x.com/2i20_is2bi",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2052414792229593088/XauoYZ6N_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2052414792229593088/XauoYZ6N_400x400.jpg"
   },
   {
     "id": "yiyo",
@@ -6839,16 +6840,17 @@
     "stage_name": "Mini",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/mini.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1948720940550160387",
         "current_handle": "KageReru_mini",
         "url": "https://x.com/KageReru_mini",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126258784851103744/Pw--1J9x_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2126258784851103744/Pw--1J9x_400x400.jpg"
   },
   {
     "id": "amu",
@@ -6871,16 +6873,17 @@
     "stage_name": "Nara",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/nara.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1689189054410371072",
         "current_handle": "KISEO_NARA",
         "url": "https://x.com/KISEO_NARA",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2124142957251211264/hKFZgODw_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2124142957251211264/hKFZgODw_400x400.jpg"
   },
   {
     "id": "negi",
@@ -6967,16 +6970,17 @@
     "stage_name": "Coco",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/coco.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "2016176304287318016",
         "current_handle": "COCO_MEMORIA",
         "url": "https://x.com/COCO_MEMORIA",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2070515550724489216/Q1pONW5s_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2070515550724489216/Q1pONW5s_400x400.jpg"
   },
   {
     "id": "rose",
@@ -6999,16 +7003,17 @@
     "stage_name": "Hiah",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/hiah.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1874744683441836032",
         "current_handle": "Mewro_H1AH",
         "url": "https://x.com/Mewro_H1AH",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2113332859566178304/N_tMRk4t_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2113332859566178304/N_tMRk4t_400x400.jpg"
   },
   {
     "id": "nabi",
@@ -7063,16 +7068,17 @@
     "stage_name": "Yuzu",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/yuzu.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1524403408999837696",
         "current_handle": "Nekiru_YUZU_",
         "url": "https://x.com/Nekiru_YUZU_",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127034227162284032/Vgm4ZVpJ_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2127034227162284032/Vgm4ZVpJ_400x400.jpg"
   },
   {
     "id": "kuyo",
@@ -7111,32 +7117,34 @@
     "stage_name": "Yuriko",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/yuriko.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1487809149593272323",
         "current_handle": "NoLimit_YRK",
         "url": "https://x.com/NoLimit_YRK",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2058857179265044480/LbE6E7Al_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2058857179265044480/LbE6E7Al_400x400.jpg"
   },
   {
     "id": "zero-nolimit",
     "stage_name": "Zero (NOLiMIT)",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/zero-nolimit.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1669164569951109120",
         "current_handle": "NoLimit_Zer0",
         "url": "https://x.com/NoLimit_Zer0",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2058858289614712833/d9GcIrPF_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2058858289614712833/d9GcIrPF_400x400.jpg"
   },
   {
     "id": "riyu",
@@ -7191,15 +7199,16 @@
     "stage_name": "Ever",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/ever.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1905596199018823680",
         "current_handle": "Nekiru_EVER__",
         "url": "https://x.com/Nekiru_EVER__",
-        "avatar_url": null
+        "avatar_url": "https://pbs.twimg.com/profile_images/2127094687735693313/iU4j7ScU_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2127094687735693313/iU4j7ScU_400x400.jpg"
   }
 ]
