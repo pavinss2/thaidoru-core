@@ -147,7 +147,13 @@
     "country": "Korea",
     "status": "active",
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
-    "sns": []
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/liveatelier_co"
+      }
+    ],
+    "website_url": null
   },
   {
     "id": "eden",
@@ -155,7 +161,13 @@
     "country": "Korea",
     "status": "active",
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
-    "sns": []
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/EDEN_OFCL"
+      }
+    ],
+    "website_url": null
   },
   {
     "id": "sooso-ent",
@@ -163,7 +175,13 @@
     "country": "Korea",
     "status": "active",
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
-    "sns": []
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/soosoent"
+      }
+    ],
+    "website_url": null
   },
   {
     "id": "individual",

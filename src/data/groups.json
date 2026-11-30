@@ -989,8 +989,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/KAGERERU_OFCL"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "memoria",
@@ -999,8 +1010,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/MEMORIA_OFCL"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "h7kd",
@@ -1009,8 +1031,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/H7KD_ofcl"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "no-limit",
@@ -1019,8 +1052,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/NoLimit_ofcl"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "nekiru",
@@ -1029,8 +1073,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/NEKIRU_Official"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "kokoiya",
@@ -1039,8 +1094,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/KOKOIYA_STAFF"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "kiseo",
@@ -1049,8 +1115,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/KISEO_INFO"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "mewro",
@@ -1059,8 +1136,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/Mewrofficial"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "solanin",
@@ -1069,8 +1157,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/solanin_info"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "22-percent",
@@ -1079,8 +1178,19 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/isibipro_22"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   },
   {
     "id": "ioona",
@@ -1089,7 +1199,18 @@
     "status": "active",
     "country": "Korea",
     "music_links": {},
-    "sns": [],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "sns": [
+      {
+        "platform": "x",
+        "url": "https://x.com/ioona_ofcl"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "native_name": null,
+    "debut_date": null,
+    "theme_color": {
+      "name": "Theme",
+      "hex": "#3b82f6"
+    }
   }
 ]
