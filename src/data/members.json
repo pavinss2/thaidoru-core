@@ -5360,7 +5360,7 @@
         "profile_id": "1770720120140414976",
         "current_handle": "Sumomo_Erin",
         "url": "https://x.com/Sumomo_Erin",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2080262710965735424/GFMITVdW_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126947321560870912/XV48HBj1_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -5382,7 +5382,14 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/erin.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2080262710965735424/GFMITVdW_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2126947321560870912/XV48HBj1_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/erin/2026-12-01.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2080262710965735424/GFMITVdW_400x400.jpg",
+        "archived_at": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "yosei",
@@ -5400,7 +5407,7 @@
         "profile_id": "1983975522070822912",
         "current_handle": "Sumomo_Yosei",
         "url": "https://x.com/Sumomo_Yosei",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2080263510194597888/kQHOtxVv_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126948936690847744/52iukvp0_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -5422,7 +5429,14 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/yosei.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2080263510194597888/kQHOtxVv_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2126948936690847744/52iukvp0_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/yosei/2026-12-01.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2080263510194597888/kQHOtxVv_400x400.jpg",
+        "archived_at": "2026-12-01"
+      }
+    ]
   },
   {
     "id": "mata",
@@ -7343,15 +7357,17 @@
     "stage_name": "Dia",
     "real_name": {},
     "birthday": {},
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/dia.webp",
     "sns": [
       {
         "platform": "x",
-        "profile_id": null,
+        "profile_id": "1753408704282849280",
         "current_handle": "DIA_MEMORIA",
-        "url": "https://x.com/DIA_MEMORIA"
+        "url": "https://x.com/DIA_MEMORIA",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2070515730710487041/Ho8npZH5_400x400.jpg"
       }
-    ]
+    ],
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2070515730710487041/Ho8npZH5_400x400.jpg"
   },
   {
     "id": "tsubasa",
