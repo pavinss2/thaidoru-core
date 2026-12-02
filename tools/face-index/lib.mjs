@@ -34,7 +34,12 @@ export function decode(b64, scale) {
   return Array.from(new Int8Array(buf.buffer, buf.byteOffset, buf.length), (x) => x / scale);
 }
 /** int8 scale that fits every value of these vectors. */
-export const scaleFor = (vecs) => Math.floor(127 / Math.max(0.01, ...vecs.flatMap((v) => v.map(Math.abs))));
+// A loop, not Math.max(...all values): thousands of refs x 128 overflow the call stack.
+export const scaleFor = (vecs) => {
+  let max = 0.01;
+  for (const v of vecs) for (const x of v) if (Math.abs(x) > max) max = Math.abs(x);
+  return Math.floor(127 / max);
+};
 export const keyOf = (prefix, data) => `${prefix}:${crypto.createHash('sha1').update(data).digest('hex').slice(0, 12)}`;
 
 // ---------- model ----------
