@@ -4300,5 +4300,19 @@
     },
     "joined_date": null,
     "end_date": null
+  },
+  {
+    "id": "raincore_maemi",
+    "group_id": "raincore",
+    "member_id": "maemi",
+    "status": "active",
+    "role": "member",
+    "color": {
+      "name": "N/A",
+      "hex": "#7f8c8d",
+      "shade": null
+    },
+    "joined_date": null,
+    "end_date": null
   }
 ]

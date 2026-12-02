@@ -8444,5 +8444,21 @@
         "avatar_url": "https://pbs.twimg.com/profile_images/2057810143203713024/mGXpEA3i_400x400.jpg"
       }
     ]
+  },
+  {
+    "id": "maemi",
+    "stage_name": "Maemi",
+    "real_name": {},
+    "birthday": {},
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "1877863978724130816",
+        "current_handle": "maemi_ripacute",
+        "url": "https://x.com/maemi_ripacute",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1973698143759007744/PonZCWNb_400x400.jpg"
+      }
+    ]
   }
 ]
