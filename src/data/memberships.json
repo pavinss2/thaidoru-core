@@ -3650,9 +3650,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
     },
     "joined_date": null,
     "end_date": null
@@ -3664,9 +3664,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Yellow",
+      "hex": "#f1c40f",
+      "shade": "Yellow"
     },
     "joined_date": null,
     "end_date": null
@@ -3678,9 +3678,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Red",
+      "hex": "#e74c3c",
+      "shade": "Red"
     },
     "joined_date": null,
     "end_date": null
@@ -3692,9 +3692,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Orange",
+      "hex": "#e67e22",
+      "shade": "Orange"
     },
     "joined_date": null,
     "end_date": null
@@ -3706,9 +3706,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Sky Blue",
+      "hex": "#87ceeb",
+      "shade": "Blue"
     },
     "joined_date": null,
     "end_date": null
@@ -3720,9 +3720,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Dark Blue",
+      "hex": "#1f3a93",
+      "shade": "Blue"
     },
     "joined_date": null,
     "end_date": null
@@ -3734,9 +3734,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Green",
+      "hex": "#27ae60",
+      "shade": "Green"
     },
     "joined_date": null,
     "end_date": null
@@ -3748,9 +3748,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Black",
+      "hex": "#555555",
+      "shade": "Black"
     },
     "joined_date": null,
     "end_date": null
@@ -4056,9 +4056,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Pink",
+      "hex": "#ff69b4",
+      "shade": "Pink"
     },
     "joined_date": null,
     "end_date": null
@@ -4070,9 +4070,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Blue",
+      "hex": "#3498db",
+      "shade": "Blue"
     },
     "joined_date": null,
     "end_date": null
@@ -4084,9 +4084,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Orange",
+      "hex": "#e67e22",
+      "shade": "Orange"
     },
     "joined_date": null,
     "end_date": null
@@ -4098,9 +4098,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "White",
+      "hex": "#ffffff",
+      "shade": "White"
     },
     "joined_date": null,
     "end_date": null
@@ -4112,9 +4112,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Purple",
+      "hex": "#9b59b6",
+      "shade": "Purple"
     },
     "joined_date": null,
     "end_date": null
@@ -4126,9 +4126,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Green",
+      "hex": "#27ae60",
+      "shade": "Green"
     },
     "joined_date": null,
     "end_date": null
@@ -4140,9 +4140,9 @@
     "status": "active",
     "role": "member",
     "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
+      "name": "Yellow",
+      "hex": "#f1c40f",
+      "shade": "Yellow"
     },
     "joined_date": null,
     "end_date": null
