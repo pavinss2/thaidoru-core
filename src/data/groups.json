@@ -1405,6 +1405,12 @@
         "current_handle": "raincoreidol",
         "url": "https://x.com/raincoreidol",
         "avatar_url": "https://pbs.twimg.com/profile_images/2062913597232254976/qBkVyFL3_400x400.jpg"
+      },
+      {
+        "platform": "instagram",
+        "profile_id": null,
+        "current_handle": "raincoreidol",
+        "url": "https://www.instagram.com/raincoreidol"
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp"
@@ -1467,6 +1473,12 @@
         "profile_id": null,
         "current_handle": "NyZas.official",
         "url": "https://www.facebook.com/NyZas.official"
+      },
+      {
+        "platform": "instagram",
+        "profile_id": null,
+        "current_handle": "nyzas.official",
+        "url": "https://www.instagram.com/nyzas.official"
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp"
