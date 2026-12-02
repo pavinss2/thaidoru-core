@@ -200,5 +200,64 @@
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
     "sns": [],
     "description": "Independent groups with no agency."
+  },
+  {
+    "id": "genai-entertainment",
+    "name": "GENAi Entertainment",
+    "country": "Thailand",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "1814238353187020800",
+        "current_handle": "GENAi_Ent",
+        "url": "https://x.com/GENAi_Ent",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2125511629546950656/GbutfWbE_400x400.jpg"
+      }
+    ],
+    "description": "Thai idol agency (GEN Ai Entertainment) behind PEACH YOU and Neko Pon!."
+  },
+  {
+    "id": "honey-parades",
+    "name": "Honey Parades",
+    "country": "Thailand",
+    "status": "active",
+    "website_url": "https://www.honeyparades.com",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "2066048681401630720",
+        "current_handle": "HoneyParades",
+        "url": "https://x.com/HoneyParades",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2066048989192179712/009sdyQK_400x400.jpg"
+      },
+      {
+        "platform": "youtube",
+        "profile_id": null,
+        "current_handle": "honeyparades",
+        "url": "https://www.youtube.com/@honeyparades"
+      }
+    ],
+    "description": "Thai idol agency founded by Mook Worranit; home of Candy Pop!."
+  },
+  {
+    "id": "zound20music",
+    "name": "Zound20Music",
+    "country": "Thailand",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/company_zound20music.webp",
+    "sns": [],
+    "description": "Thai music label behind NyZas. No X account."
+  },
+  {
+    "id": "individual-th",
+    "name": "Individual",
+    "country": "Thailand",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [],
+    "description": "Independent Thai groups with no agency."
   }
 ]
