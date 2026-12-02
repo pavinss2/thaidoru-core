@@ -4246,20 +4246,6 @@
     "end_date": null
   },
   {
-    "id": "nyzas_eve",
-    "group_id": "nyzas",
-    "member_id": "eve",
-    "status": "active",
-    "role": "member",
-    "color": {
-      "name": "N/A",
-      "hex": "#7f8c8d",
-      "shade": null
-    },
-    "joined_date": null,
-    "end_date": null
-  },
-  {
     "id": "nyzas_inninn",
     "group_id": "nyzas",
     "member_id": "inninn",

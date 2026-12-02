@@ -8433,23 +8433,6 @@
     "avatar_source_url": "https://pbs.twimg.com/profile_images/2057809055092224000/nJuuTl7n_400x400.jpg"
   },
   {
-    "id": "eve",
-    "stage_name": "Eve",
-    "real_name": {},
-    "birthday": {},
-    "avatar_cached_path": "assets/avatars/eve.webp",
-    "sns": [
-      {
-        "platform": "x",
-        "profile_id": "1804364112585199620",
-        "current_handle": "EveNyZas",
-        "url": "https://x.com/EveNyZas",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1858133431462637568/K-_ftqEp_400x400.jpg"
-      }
-    ],
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/1858133431462637568/K-_ftqEp_400x400.jpg"
-  },
-  {
     "id": "inninn",
     "stage_name": "Inninn",
     "real_name": {},

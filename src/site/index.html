@@ -1462,6 +1462,17 @@
       box-shadow: 0 0 12px rgba(245, 158, 11, 0.3);
     }
 
+    .btn-edit.btn-danger {
+      background: rgba(239, 68, 68, 0.15);
+      border-color: rgba(239, 68, 68, 0.45);
+      color: #fca5a5;
+    }
+    .btn-edit.btn-danger:hover {
+      background: rgba(239, 68, 68, 0.25);
+      border-color: #ef4444;
+      box-shadow: 0 0 12px rgba(239, 68, 68, 0.3);
+    }
+
     /* Form Styles */
     .form-row {
       display: grid;
@@ -1976,6 +1987,7 @@
         <div style="margin-top: 0.75rem;">
           <button class="btn-edit admin-only" id="btn-edit-current-member">✏️ Edit Idol Data</button>
           <button class="btn-edit admin-only" id="btn-duplicate-current-member" title="Add this idol to another group, pre-filled from their current membership. Same idol ID, so all their groups show together.">📄 Duplicate to Another Group</button>
+          <button class="btn-edit btn-danger admin-only" id="btn-delete-current-member" title="Remove this idol and all of their group memberships from the directory.">🗑️ Delete Idol</button>
         </div>
       </div>
       <div class="modal-body">
@@ -2903,6 +2915,22 @@
           }
           if (!tree.length) { showToast('main already has these edits.', 'info'); return; }
 
+          // Idols deleted in the editor: delete their cached avatar files too,
+          // so nothing orphaned is left in assets/avatars.
+          const keptIds = new Set((state.data.members || []).map(m => m.id));
+          for (const m of publishedData.members || []) {
+            if (keptIds.has(m.id)) continue;
+            const paths = [m.avatar_cached_path, ...(m.avatar_history || []).map(h => h.path)].filter(Boolean);
+            for (const p of paths) {
+              try {
+                await gh(`/contents/${p}?ref=${headSha}`);
+                tree.push({ path: p, mode: '100644', type: 'blob', sha: null });
+              } catch (e) {
+                if (e.status !== 404) throw e; // already gone on main
+              }
+            }
+          }
+
           const newTree = await gh('/git/trees', { method: 'POST', body: { base_tree: headCommit.tree.sha, tree } });
           const body = `Edits from the web editor (+ added, - removed):\n\n${summary.join('\n')}`;
           const commit = await gh('/git/commits', {
@@ -3387,6 +3415,31 @@
         }
 
         showToast(`✅ Saved idol ${stageName} successfully!`, 'success');
+      }
+
+      /**
+       * Removes an idol and every one of their memberships (one idol ID covers
+       * all their groups). "Save to GitHub" then drops them from the data files
+       * and deletes their cached avatar files.
+       */
+      function deleteMember(memberId) {
+        if (!isAdmin()) return;
+        const member = state.data.members.find(m => m.id === memberId);
+        if (!member) return;
+        const memberships = state.data.memberships.filter(ms => ms.member_id === memberId);
+        const groupNames = memberships.map(ms => groupMap.get(ms.group_id)?.name || ms.group_id);
+        const where = groupNames.length ? ` and their ${groupNames.length} group membership${groupNames.length > 1 ? 's' : ''} (${groupNames.join(', ')})` : '';
+        if (!confirm(`Delete ${member.stage_name} (${member.id})${where} from the directory?\n\nTip: if they just left a group, edit the membership to "graduated" instead, so their history stays.`)) return;
+
+        state.data.members = state.data.members.filter(m => m.id !== memberId);
+        state.data.memberships = state.data.memberships.filter(ms => ms.member_id !== memberId);
+
+        saveCustomData();
+        buildIndexes();
+        refreshFilters();
+        closeModal();
+        render();
+        showToast(`🗑️ Deleted ${member.stage_name}. Save to GitHub to publish.`, 'success');
       }
 
       function openEditGroupModal(groupId) {
@@ -4082,6 +4135,9 @@
         });
         document.getElementById('btn-duplicate-current-member').addEventListener('click', () => {
           if (currentOpenMemberId) openEditMemberModal(currentOpenMemberId, false, { addGroup: true });
+        });
+        document.getElementById('btn-delete-current-member').addEventListener('click', () => {
+          if (currentOpenMemberId) deleteMember(currentOpenMemberId);
         });
         document.getElementById('btn-edit-current-group').addEventListener('click', () => {
           if (currentOpenGroupId) openEditGroupModal(currentOpenGroupId);
