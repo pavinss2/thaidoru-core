@@ -1313,5 +1313,162 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "candy-pop",
+    "company_id": "honey-parades",
+    "name": "Candy Pop!",
+    "status": "active",
+    "country": "Thailand",
+    "debut_date": "2026-11-21",
+    "music_links": {},
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "2123867937148956672",
+        "current_handle": "CandyPopTH",
+        "url": "https://x.com/CandyPopTH",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2124076298322788352/IY4dpf4b_400x400.jpg"
+      },
+      {
+        "platform": "facebook",
+        "profile_id": null,
+        "current_handle": "Candypop.idol",
+        "url": "https://www.facebook.com/Candypop.idol"
+      },
+      {
+        "platform": "instagram",
+        "profile_id": null,
+        "current_handle": "candypop.idol",
+        "url": "https://www.instagram.com/candypop.idol"
+      },
+      {
+        "platform": "tiktok",
+        "profile_id": null,
+        "current_handle": "candypopth",
+        "url": "https://www.tiktok.com/@candypopth"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "akira-kuro",
+    "company_id": "individual-th",
+    "name": "AKIRA KURØ",
+    "status": "active",
+    "country": "Thailand",
+    "debut_date": null,
+    "music_links": {
+      "spotify": "https://open.spotify.com/artist/0cOYHUFa2s7VRfOaPntwBR"
+    },
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "1033936926548451329",
+        "current_handle": "akirakuroidol",
+        "url": "https://x.com/akirakuroidol",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2083925334257442816/-IQUGSWn_400x400.jpg"
+      },
+      {
+        "platform": "facebook",
+        "profile_id": null,
+        "current_handle": "akirakuroofficial",
+        "url": "https://www.facebook.com/akirakuroofficial"
+      },
+      {
+        "platform": "instagram",
+        "profile_id": null,
+        "current_handle": "akirakuroofficial",
+        "url": "https://www.instagram.com/akirakuroofficial"
+      },
+      {
+        "platform": "youtube",
+        "profile_id": null,
+        "current_handle": "AKIRAKUROOFFICIAL",
+        "url": "https://www.youtube.com/@AKIRAKUROOFFICIAL"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "raincore",
+    "company_id": "individual-th",
+    "name": "raincore",
+    "status": "active",
+    "country": "Thailand",
+    "debut_date": null,
+    "music_links": {},
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "2062912045784391680",
+        "current_handle": "raincoreidol",
+        "url": "https://x.com/raincoreidol",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2062913597232254976/qBkVyFL3_400x400.jpg"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "amai-drop",
+    "company_id": "individual-th",
+    "name": "Amai Drop",
+    "status": "active",
+    "country": "Thailand",
+    "debut_date": null,
+    "music_links": {},
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "2115732067401248769",
+        "current_handle": "Amai_Drop",
+        "url": "https://x.com/Amai_Drop",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2115732849827688448/zB5UM80h_400x400.jpg"
+      },
+      {
+        "platform": "instagram",
+        "profile_id": null,
+        "current_handle": "amai_drop",
+        "url": "https://www.instagram.com/amai_drop"
+      },
+      {
+        "platform": "tiktok",
+        "profile_id": null,
+        "current_handle": "amai.drop",
+        "url": "https://www.tiktok.com/@amai.drop"
+      },
+      {
+        "platform": "youtube",
+        "profile_id": null,
+        "current_handle": "amaidrop",
+        "url": "https://www.youtube.com/@amaidrop"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "nyzas",
+    "company_id": "zound20music",
+    "name": "NyZas",
+    "status": "active",
+    "country": "Thailand",
+    "debut_date": null,
+    "music_links": {},
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "1775056222452129792",
+        "current_handle": "nyzas_official",
+        "url": "https://x.com/nyzas_official",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2057820291519389698/DzNsnGpd_400x400.jpg"
+      },
+      {
+        "platform": "facebook",
+        "profile_id": null,
+        "current_handle": "NyZas.official",
+        "url": "https://www.facebook.com/NyZas.official"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
   }
 ]
