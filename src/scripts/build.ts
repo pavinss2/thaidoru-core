@@ -84,6 +84,32 @@ if (fs.existsSync(X_LINK_STATUS)) {
   fs.copyFileSync(X_LINK_STATUS, path.join(DIST_V1_DIR, 'x-link-status.json'));
 }
 
+// Face embeddings for Cheki Tracker's "Identify from photo" (built by the
+// Build Face Index workflow), only for current members, with what the result
+// card shows (the tracker may not have every member in its own lists).
+const FACE_INDEX = path.join(DATA_DIR, 'face-index.json');
+if (fs.existsSync(FACE_INDEX)) {
+  const fi = JSON.parse(fs.readFileSync(FACE_INDEX, 'utf-8'));
+  const cdn = process.env.CDN_BASE_URL || 'https://pavinss2.github.io/thaidoru-core';
+  const faceMembers: Record<string, string[]> = {};
+  const people: Record<string, { name: string; groups: string[]; avatar: string | null }> = {};
+  for (const [id, m] of Object.entries(fi.members as Record<string, { refs: string[] }>)) {
+    const mem = memberMap.get(id);
+    if (!mem || m.refs.length === 0) continue;
+    faceMembers[id] = m.refs;
+    const tenures = memberships
+      .filter(ms => ms.member_id === id)
+      .sort((a, b) => Number(b.status === 'active') - Number(a.status === 'active') || String(b.joined_date ?? '').localeCompare(String(a.joined_date ?? '')));
+    people[id] = {
+      name: mem.stage_name,
+      groups: tenures.map(ms => groupMap.get(ms.group_id)?.name).filter((g): g is string => Boolean(g)),
+      avatar: mem.avatar_cached_path ? `${cdn}/${mem.avatar_cached_path}${mem.avatar_history?.length ? `?v=${mem.avatar_history.length}` : ''}` : null,
+    };
+  }
+  const { members: _omit, ...meta } = fi;
+  fs.writeFileSync(path.join(DIST_V1_DIR, 'face-index.json'), JSON.stringify({ ...meta, members: faceMembers, people }));
+}
+
 // 6. Build Denormalized "all.json" Bundle
 console.log(' Generating combined "all.json" bundle...');
 const cdnBase = process.env.CDN_BASE_URL || 'https://pavinss2.github.io/thaidoru-core';

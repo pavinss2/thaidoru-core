@@ -168,6 +168,31 @@ try {
   const otherMissing = missingGroupSns.filter(g => g.country !== 'Thailand');
   if (otherMissing.length) console.warn(`  WARN: ${otherMissing.length} non-Thai group(s) have no X/Instagram yet: ${otherMissing.map(g => g.id).join(', ')}`);
 
+  // Test 12: Face recognition data (Cheki Tracker "Identify from photo").
+  // face-refs.json = extra photo URLs per member; face-index.json = embeddings
+  // built from them by tools/face-index (Build Face Index workflow). Ids of
+  // deleted members only warn: the next index build drops them.
+  const faceRefsPath = path.join(DATA_DIR, 'face-refs.json');
+  if (fs.existsSync(faceRefsPath)) {
+    const faceRefs = JSON.parse(fs.readFileSync(faceRefsPath, 'utf-8'));
+    const badRefs = Object.entries(faceRefs).filter(([, urls]) =>
+      !Array.isArray(urls) || urls.some(u => typeof u !== 'string' || !u.startsWith('https://')));
+    assert(badRefs.length === 0, `face-refs.json lists only https URLs per member${badRefs.length ? ` (bad: ${badRefs.map(([id]) => id).join(', ')})` : ''}`);
+    const unknownRefIds = Object.keys(faceRefs).filter(id => !memberIds.has(id));
+    if (unknownRefIds.length) console.warn(`  WARN: face-refs.json has unknown member ids: ${unknownRefIds.join(', ')}`);
+  }
+  const faceIndexPath = path.join(DATA_DIR, 'face-index.json');
+  if (fs.existsSync(faceIndexPath)) {
+    const fi = JSON.parse(fs.readFileSync(faceIndexPath, 'utf-8'));
+    const entries = Object.values(fi.members ?? {}) as { keys: string[]; refs: string[] }[];
+    const shapeOk = fi.version === 1 && fi.dim === 128 && Array.isArray(fi.mean) && fi.mean.length === 128 && fi.scale > 0 &&
+      entries.every(m => Array.isArray(m.refs) && Array.isArray(m.keys) && m.refs.length === m.keys.length &&
+        m.refs.every(r => Buffer.from(r, 'base64').length === 128));
+    assert(shapeOk, `face-index.json is well formed (${entries.length} members, ${entries.reduce((n, m) => n + m.refs.length, 0)} faces)`);
+    const unknownIndexIds = Object.keys(fi.members ?? {}).filter(id => !memberIds.has(id));
+    if (unknownIndexIds.length) console.warn(`  WARN: face-index.json has unknown member ids (dropped from the site build): ${unknownIndexIds.join(', ')}`);
+  }
+
 } catch (err) {
   console.error('Test Suite Threw Exception:', err);
   failed++;
