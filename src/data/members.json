@@ -5286,9 +5286,9 @@
       {
         "platform": "x",
         "profile_id": "1199657745755955201",
-        "current_handle": "Sumomo_namfah",
-        "url": "https://x.com/Sumomo_namfah",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2080265090088239104/r2jBDJOk_400x400.jpg"
+        "current_handle": "Sumomo_Namfah",
+        "url": "https://x.com/Sumomo_Namfah",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126974245012209664/AS-hb4ax_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -5310,7 +5310,14 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/namfah.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2080265090088239104/r2jBDJOk_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2126974245012209664/AS-hb4ax_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/namfah/2026-12-02.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2080265090088239104/r2jBDJOk_400x400.jpg",
+        "archived_at": "2026-12-02"
+      }
+    ]
   },
   {
     "id": "punch-sumomo",
