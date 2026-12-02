@@ -84,6 +84,20 @@ if (fs.existsSync(X_LINK_STATUS)) {
   fs.copyFileSync(X_LINK_STATUS, path.join(DIST_V1_DIR, 'x-link-status.json'));
 }
 
+// Face embeddings for Cheki Tracker's "Identify from photo" (built by the
+// Build Face Index workflow). Only current members, minus build-cache fields.
+const FACE_INDEX = path.join(DATA_DIR, 'face-index.json');
+if (fs.existsSync(FACE_INDEX)) {
+  const fi = JSON.parse(fs.readFileSync(FACE_INDEX, 'utf-8'));
+  const faceMembers = Object.fromEntries(
+    Object.entries(fi.members as Record<string, { refs: string[] }>)
+      .filter(([id, m]) => memberMap.has(id) && m.refs.length > 0)
+      .map(([id, m]) => [id, m.refs])
+  );
+  const { members: _omit, ...meta } = fi;
+  fs.writeFileSync(path.join(DIST_V1_DIR, 'face-index.json'), JSON.stringify({ ...meta, members: faceMembers }));
+}
+
 // 6. Build Denormalized "all.json" Bundle
 console.log(' Generating combined "all.json" bundle...');
 const cdnBase = process.env.CDN_BASE_URL || 'https://pavinss2.github.io/thaidoru-core';
