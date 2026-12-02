@@ -1239,5 +1239,79 @@
       "name": "Theme",
       "hex": "#3b82f6"
     }
+  },
+  {
+    "id": "peachyou",
+    "company_id": "genai-entertainment",
+    "name": "PEACH YOU",
+    "status": "active",
+    "country": "Thailand",
+    "debut_date": null,
+    "music_links": {},
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "1347879490991493123",
+        "current_handle": "peachyouidol",
+        "url": "https://x.com/peachyouidol",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2122324316507561984/0TYY6Pro_400x400.jpg"
+      },
+      {
+        "platform": "facebook",
+        "profile_id": null,
+        "current_handle": "peachyou.idol",
+        "url": "https://www.facebook.com/peachyou.idol"
+      },
+      {
+        "platform": "instagram",
+        "profile_id": null,
+        "current_handle": "peachyou.official",
+        "url": "https://www.instagram.com/peachyou.official"
+      },
+      {
+        "platform": "tiktok",
+        "profile_id": null,
+        "current_handle": "peachyou.th",
+        "url": "https://www.tiktok.com/@peachyou.th"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+  },
+  {
+    "id": "nekopon",
+    "company_id": "genai-entertainment",
+    "name": "Neko Pon!",
+    "status": "active",
+    "country": "Thailand",
+    "debut_date": null,
+    "music_links": {},
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "1843204895782154240",
+        "current_handle": "nekoponofficial",
+        "url": "https://x.com/nekoponofficial",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2104469893026594816/u4xJq3iw_400x400.jpg"
+      },
+      {
+        "platform": "facebook",
+        "profile_id": null,
+        "current_handle": "nekopon.official",
+        "url": "https://www.facebook.com/nekopon.official"
+      },
+      {
+        "platform": "instagram",
+        "profile_id": null,
+        "current_handle": "nekopon.official",
+        "url": "https://www.instagram.com/nekopon.official"
+      },
+      {
+        "platform": "tiktok",
+        "profile_id": null,
+        "current_handle": "nekopon.official",
+        "url": "https://www.tiktok.com/@nekopon.official"
+      }
+    ],
+    "avatar_cached_path": "assets/avatars/default_avatar.webp"
   }
 ]

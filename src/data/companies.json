@@ -200,5 +200,22 @@
     "avatar_cached_path": "assets/avatars/default_avatar.webp",
     "sns": [],
     "description": "Independent groups with no agency."
+  },
+  {
+    "id": "genai-entertainment",
+    "name": "GENAi Entertainment",
+    "country": "Thailand",
+    "status": "active",
+    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "sns": [
+      {
+        "platform": "x",
+        "profile_id": "1814238353187020800",
+        "current_handle": "GENAi_Ent",
+        "url": "https://x.com/GENAi_Ent",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2125511629546950656/GbutfWbE_400x400.jpg"
+      }
+    ],
+    "description": "Thai idol agency (GEN Ai Entertainment) behind PEACH YOU and Neko Pon!."
   }
 ]
