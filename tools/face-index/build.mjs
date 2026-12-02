@@ -7,38 +7,27 @@
 //   2. extra photo URLs from src/data/face-refs.json ({ "<member id>": [url, ...] }),
 //      downloaded in memory only. A photo with several faces keeps the face that
 //      best matches the member's avatars, and only if it clearly does.
+//   3. faces learned from logged chekis, src/data/face-extra.json (written by
+//      learn.mjs; embeddings only, keyed by a hash of the photo).
 //
 // Results are cached by source key inside face-index.json, so a run only
 // downloads/embeds what is new. Run from this folder:
 //   npm ci && node build.mjs [--only id1,id2] [--dry-run] [--eval-only]
-//
-// The recogniser in the browser (cheki-tracker-v2 lib/faceRecognizer.ts) must
-// use the same model version, detector options and flip-averaging as below.
 
 import fs from 'fs';
 import path from 'path';
-import crypto from 'crypto';
-import { fileURLToPath } from 'url';
-import { createRequire } from 'module';
-import sharp from 'sharp';
+import {
+  DATA, ROOT, MODEL_ID, normalize, dot, center, encode, decode, scaleFor, keyOf, loadModels, embedFaces, download,
+} from './lib.mjs';
 
-const require = createRequire(import.meta.url);
-const tf = require('@tensorflow/tfjs-node');
-const faceapi = require('@vladmandic/face-api');
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(__dirname, '../..');
-const DATA = path.join(ROOT, 'src/data');
 const INDEX_PATH = path.join(DATA, 'face-index.json');
 const REFS_PATH = path.join(DATA, 'face-refs.json');
-const MODEL_DIR = path.join(__dirname, 'node_modules/@vladmandic/face-api/model');
+const EXTRA_PATH = path.join(DATA, 'face-extra.json');
 
-export const MODEL_ID = '@vladmandic/face-api@1.7.15 ssd_mobilenetv1+face_landmark_68+face_recognition flip-avg';
 const MIN_FACE_SCORE = 0.5;     // detector confidence for reference photos
 const MAX_URL_REFS = 10;        // extra photos kept per member
 const ACCEPT_SCORE = 0.3;       // centred cosine to the member's avatars
 const ACCEPT_MARGIN = 0.1;      // ...and this far ahead of the next face in a group photo
-const MAX_SIDE = 1280;          // downscale big photos before detection
 
 const args = process.argv.slice(2);
 const flag = (n) => args.includes(n);
@@ -46,67 +35,6 @@ const optVal = (n) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] :
 const DRY_RUN = flag('--dry-run');
 const EVAL_ONLY = flag('--eval-only');
 const ONLY = new Set((optVal('--only') || process.env.ONLY_IDS || '').split(',').map((s) => s.trim()).filter(Boolean));
-
-// ---------- vector helpers (mirrored in cheki-tracker-v2 lib/faceMatch.ts) ----------
-const normalize = (v) => { const n = Math.hypot(...v) || 1; return v.map((x) => x / n); };
-const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
-const center = (v, mean) => normalize(v.map((x, i) => x - mean[i]));
-function encode(v, scale) {
-  const q = Int8Array.from(v, (x) => Math.max(-127, Math.min(127, Math.round(x * scale))));
-  return Buffer.from(q.buffer).toString('base64');
-}
-function decode(b64, scale) {
-  const buf = Buffer.from(b64, 'base64');
-  return Array.from(new Int8Array(buf.buffer, buf.byteOffset, buf.length), (x) => x / scale);
-}
-const keyOf = (prefix, data) => `${prefix}:${crypto.createHash('sha1').update(data).digest('hex').slice(0, 12)}`;
-
-// ---------- model ----------
-const detectorOptions = new faceapi.SsdMobilenetv1Options({ minConfidence: MIN_FACE_SCORE, maxResults: 20 });
-
-async function loadModels() {
-  await faceapi.nets.ssdMobilenetv1.loadFromDisk(MODEL_DIR);
-  await faceapi.nets.faceLandmark68Net.loadFromDisk(MODEL_DIR);
-  await faceapi.nets.faceRecognitionNet.loadFromDisk(MODEL_DIR);
-}
-
-/** Every face in the image, largest first: { score, area, vec } (vec = unit, uncentred). */
-async function embedFaces(input) {
-  const { data, info } = await sharp(input)
-    .rotate() // honour EXIF orientation
-    .resize({ width: MAX_SIDE, height: MAX_SIDE, fit: 'inside', withoutEnlargement: true })
-    .removeAlpha()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-  const img = tf.tensor3d(data, [info.height, info.width, 3]);
-  try {
-    const faces = await faceapi.detectAllFaces(img, detectorOptions).withFaceLandmarks();
-    const out = [];
-    for (const f of faces) {
-      const [crop] = await faceapi.extractFaceTensors(img, [f.alignedRect]);
-      const flipped = tf.reverse(crop, 1);
-      const a = await faceapi.computeFaceDescriptor(crop);
-      const b = await faceapi.computeFaceDescriptor(flipped);
-      tf.dispose([crop, flipped]);
-      out.push({ score: f.detection.score, area: f.detection.box.area, vec: normalize(Array.from(a, (x, i) => x + b[i])) });
-    }
-    return out.sort((x, y) => y.area - x.area);
-  } finally {
-    img.dispose();
-  }
-}
-
-async function download(url) {
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 20000);
-  try {
-    const res = await fetch(url, { signal: ctrl.signal, headers: { 'User-Agent': 'thaidoru-face-index/1.0' } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return Buffer.from(await res.arrayBuffer());
-  } finally {
-    clearTimeout(timer);
-  }
-}
 
 // ---------- main ----------
 const members = JSON.parse(fs.readFileSync(path.join(DATA, 'members.json'), 'utf-8'));
@@ -145,7 +73,7 @@ function evaluate(entries, mean) {
 }
 
 await loadModels();
-const stats = { avatarNew: 0, avatarCached: 0, urlNew: 0, urlCached: 0, urlRejected: 0, urlFailed: 0, noFace: [] };
+const stats = { avatarNew: 0, avatarCached: 0, urlNew: 0, urlCached: 0, urlRejected: 0, urlFailed: 0, cheki: 0, noFace: [] };
 const result = new Map(); // id -> { refs: [{key, vec}], skipped: [] }
 
 // Pass 1: avatars + history (the anchors).
@@ -167,7 +95,7 @@ for (const m of members) {
     const hit = cache.get(`${m.id}|${key}`);
     if (hit) { refs.push({ key, vec: normalize(hit) }); stats.avatarCached++; continue; }
     if (rejected.has(`${m.id}|${key}`)) { skipped.push(key); stats.noFace.push(p); continue; }
-    const faces = await embedFaces(bytes);
+    const faces = await embedFaces(bytes, { minScore: MIN_FACE_SCORE });
     stats.avatarNew++;
     if (faces.length) refs.push({ key, vec: faces[0].vec });
     else { skipped.push(key); stats.noFace.push(p); }
@@ -198,7 +126,7 @@ for (const m of members) {
     if (rejected.has(`${m.id}|${key}`)) { entry.skipped.push(key); continue; }
     let faces;
     try {
-      faces = await embedFaces(await download(url));
+      faces = await embedFaces(await download(url), { minScore: MIN_FACE_SCORE });
     } catch (e) {
       console.warn(`  ${m.id}: could not load ${url} (${e.message})`);
       stats.urlFailed++;
@@ -219,6 +147,20 @@ for (const m of members) {
   }
 }
 
+// Pass 3: faces learned from logged chekis (already checked by learn.mjs).
+const extra = fs.existsSync(EXTRA_PATH) ? JSON.parse(fs.readFileSync(EXTRA_PATH, 'utf-8')) : null;
+if (extra && extra.model !== MODEL_ID) console.warn(`face-extra.json was made with "${extra.model}": skipped, run learn.mjs again.`);
+else if (extra) {
+  for (const [id, m] of Object.entries(extra.members || {})) {
+    const entry = result.get(id);
+    if (!entry || (ONLY.size && !ONLY.has(id))) continue; // unknown/removed member, or kept as it was
+    m.keys.forEach((key, i) => {
+      if (!entry.refs.some((r) => r.key === key)) entry.refs.push({ key, vec: normalize(decode(m.refs[i], extra.scale)) });
+    });
+    stats.cheki += m.keys.length;
+  }
+}
+
 const entries = [...result.entries()].filter(([, r]) => r.refs.length || r.skipped.length).sort(([a], [b]) => a.localeCompare(b));
 evaluate(entries, mean);
 console.log(JSON.stringify({ ...stats, noFace: stats.noFace.length }, null, 0));
@@ -229,8 +171,7 @@ if (EVAL_ONLY || DRY_RUN) {
   process.exit(0);
 }
 
-const maxAbs = Math.max(0.01, ...entries.flatMap(([, r]) => r.refs.flatMap((x) => x.vec.map(Math.abs))));
-const scale = Math.floor(127 / maxAbs);
+const scale = scaleFor(entries.flatMap(([, r]) => r.refs.map((x) => x.vec)));
 const index = {
   version: 1,
   model: MODEL_ID,

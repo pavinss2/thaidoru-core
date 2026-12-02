@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "eval": "node build.mjs --eval-only"
+    "eval": "node build.mjs --eval-only",
+    "learn": "node learn.mjs"
   },
   "dependencies": {
     "@tensorflow/tfjs-node": "4.22.0",

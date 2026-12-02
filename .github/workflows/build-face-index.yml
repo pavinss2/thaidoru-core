@@ -1,8 +1,9 @@
 name: Build Face Index
 
 # Rebuilds src/data/face-index.json (face embeddings per idol for Cheki
-# Tracker's "Identify from photo") from the avatars, avatar history and the
-# extra photo URLs in src/data/face-refs.json. Photos are downloaded in memory
+# Tracker's "Identify from photo") from the avatars, avatar history, the
+# extra photo URLs in src/data/face-refs.json and the faces learned from logged
+# chekis in src/data/face-extra.json (tools/face-index/learn.mjs). Photos are downloaded in memory
 # only; nothing but embeddings is committed. Cached per photo, so a run only
 # processes what is new.
 on:
@@ -10,6 +11,7 @@ on:
     branches: [main]
     paths:
       - 'src/data/face-refs.json'
+      - 'src/data/face-extra.json'
       - 'tools/face-index/**'
   schedule:
     - cron: '0 20 * * 0' # Mon 03:00 Bangkok, after the weekly avatar refresh

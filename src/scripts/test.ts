@@ -192,6 +192,16 @@ try {
     const unknownIndexIds = Object.keys(fi.members ?? {}).filter(id => !memberIds.has(id));
     if (unknownIndexIds.length) console.warn(`  WARN: face-index.json has unknown member ids (dropped from the site build): ${unknownIndexIds.join(', ')}`);
   }
+  // face-extra.json = faces learned from logged chekis (tools/face-index/learn.mjs).
+  const faceExtraPath = path.join(DATA_DIR, 'face-extra.json');
+  if (fs.existsSync(faceExtraPath)) {
+    const fx = JSON.parse(fs.readFileSync(faceExtraPath, 'utf-8'));
+    const entries = Object.values(fx.members ?? {}) as { keys: string[]; refs: string[] }[];
+    const shapeOk = fx.version === 1 && fx.scale > 0 &&
+      entries.every(m => Array.isArray(m.refs) && Array.isArray(m.keys) && m.refs.length === m.keys.length &&
+        m.keys.every(k => /^c:[0-9a-f]{12}$/.test(k)) && m.refs.every(r => Buffer.from(r, 'base64').length === 128));
+    assert(shapeOk, `face-extra.json is well formed (${entries.length} members, ${entries.reduce((n, m) => n + m.refs.length, 0)} faces)`);
+  }
 
 } catch (err) {
   console.error('Test Suite Threw Exception:', err);
