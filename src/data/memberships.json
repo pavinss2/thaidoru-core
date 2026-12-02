@@ -3055,7 +3055,7 @@
     "id": "22-percent_siso",
     "group_id": "22-percent",
     "member_id": "siso",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "Red",
@@ -3067,7 +3067,7 @@
     "id": "22-percent_yiyo",
     "group_id": "22-percent",
     "member_id": "yiyo",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "White",
@@ -3955,7 +3955,7 @@
     "id": "akira-kuro_jazzy",
     "group_id": "akira-kuro",
     "member_id": "jazzy",
-    "status": "active",
+    "status": "graduated",
     "role": "member",
     "color": {
       "name": "N/A",
