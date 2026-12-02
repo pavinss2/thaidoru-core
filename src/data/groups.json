@@ -1228,11 +1228,11 @@
         "platform": "x",
         "url": "https://x.com/ioona_ofcl",
         "current_handle": "ioona_ofcl",
-        "profile_id": null,
-        "avatar_url": null
+        "profile_id": "2085110753208778752",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2085112476325343232/cnNubCWa_400x400.jpg"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp",
+    "avatar_cached_path": "assets/avatars/group_ioona.webp",
     "native_name": null,
     "debut_date": null,
     "theme_color": {
@@ -1275,7 +1275,7 @@
         "url": "https://www.tiktok.com/@peachyou.th"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "avatar_cached_path": "assets/avatars/group_peachyou.webp"
   },
   {
     "id": "nekopon",
@@ -1312,7 +1312,7 @@
         "url": "https://www.tiktok.com/@nekopon.official"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "avatar_cached_path": "assets/avatars/group_nekopon.webp"
   },
   {
     "id": "candy-pop",
@@ -1349,7 +1349,7 @@
         "url": "https://www.tiktok.com/@candypopth"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "avatar_cached_path": "assets/avatars/group_candy-pop.webp"
   },
   {
     "id": "akira-kuro",
@@ -1388,7 +1388,7 @@
         "url": "https://www.youtube.com/@AKIRAKUROOFFICIAL"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "avatar_cached_path": "assets/avatars/group_akira-kuro.webp"
   },
   {
     "id": "raincore",
@@ -1413,7 +1413,7 @@
         "url": "https://www.instagram.com/raincoreidol"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "avatar_cached_path": "assets/avatars/group_raincore.webp"
   },
   {
     "id": "amai-drop",
@@ -1450,7 +1450,7 @@
         "url": "https://www.youtube.com/@amaidrop"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "avatar_cached_path": "assets/avatars/group_amai-drop.webp"
   },
   {
     "id": "nyzas",
@@ -1481,6 +1481,6 @@
         "url": "https://www.instagram.com/nyzas.official"
       }
     ],
-    "avatar_cached_path": "assets/avatars/default_avatar.webp"
+    "avatar_cached_path": "assets/avatars/group_nyzas.webp"
   }
 ]
