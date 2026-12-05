@@ -7320,10 +7320,17 @@
         "profile_id": "1877621186701787136",
         "current_handle": "H7KD_neru",
         "url": "https://x.com/H7KD_neru",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2080687135368331264/D8ysSv-l_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2128563698730164224/yXdu2KRt_400x400.jpg"
       }
     ],
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2080687135368331264/D8ysSv-l_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2128563698730164224/yXdu2KRt_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/neru/2026-12-05.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2080687135368331264/D8ysSv-l_400x400.jpg",
+        "archived_at": "2026-12-05"
+      }
+    ]
   },
   {
     "id": "miyami",
