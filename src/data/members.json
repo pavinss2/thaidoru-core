@@ -452,7 +452,7 @@
         "profile_id": "1866473491601711104",
         "current_handle": "janyamiyami",
         "url": "https://x.com/janyamiyami",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2087911011944947713/ej934WiG_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2130303355268521984/m42AOQPx_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -474,7 +474,14 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/jan.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2087911011944947713/ej934WiG_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2130303355268521984/m42AOQPx_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/jan/2026-12-09.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2087911011944947713/ej934WiG_400x400.jpg",
+        "archived_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "kwang",
@@ -491,7 +498,7 @@
         "profile_id": "1585611442497409024",
         "current_handle": "kwang_yamiyami",
         "url": "https://x.com/kwang_yamiyami",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2087888955043946496/LPN9BfgR_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2130303077207175168/C7WNySv7_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -513,7 +520,14 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/kwang.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2087888955043946496/LPN9BfgR_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2130303077207175168/C7WNySv7_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/kwang/2026-12-09.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2087888955043946496/LPN9BfgR_400x400.jpg",
+        "archived_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "nori",
@@ -686,7 +700,7 @@
         "profile_id": "1650692901943525378",
         "current_handle": "xiuzhen_yami",
         "url": "https://x.com/xiuzhen_yami",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2087904924424429569/APUclvpQ_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2130303031912841216/lhva0KHC_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -708,7 +722,14 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/xiu-zhen.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2087904924424429569/APUclvpQ_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2130303031912841216/lhva0KHC_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/xiu-zhen/2026-12-09.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2087904924424429569/APUclvpQ_400x400.jpg",
+        "archived_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "alice",
@@ -3525,14 +3546,21 @@
       "year": 1999
     },
     "avatar_cached_path": "assets/avatars/pchi.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2032766901521362948/X8nPx7NI_400x400.jpg",
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2129909082635300864/XyYdR9_J_400x400.jpg",
     "sns": [
       {
         "platform": "x",
         "profile_id": "1595059346937118721",
         "current_handle": "pchi__KOMA",
         "url": "https://x.com/pchi__KOMA",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2032766901521362948/X8nPx7NI_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129909082635300864/XyYdR9_J_400x400.jpg"
+      }
+    ],
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/pchi/2026-12-09.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2032766901521362948/X8nPx7NI_400x400.jpg",
+        "archived_at": "2026-12-09"
       }
     ]
   },
@@ -3549,14 +3577,21 @@
       "year": null
     },
     "avatar_cached_path": "assets/avatars/jay.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2032426579163586560/1FSgLnPH_400x400.jpg",
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2129942731879596032/G9vU5-nm_400x400.jpg",
     "sns": [
       {
         "platform": "x",
         "profile_id": "1836050865180000256",
         "current_handle": "Jay__KOMA",
         "url": "https://x.com/Jay__KOMA",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2032426579163586560/1FSgLnPH_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129942731879596032/G9vU5-nm_400x400.jpg"
+      }
+    ],
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/jay/2026-12-09.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2032426579163586560/1FSgLnPH_400x400.jpg",
+        "archived_at": "2026-12-09"
       }
     ]
   },
@@ -7222,10 +7257,17 @@
         "profile_id": "1884237962608795652",
         "current_handle": "solanin_riyu",
         "url": "https://x.com/solanin_riyu",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2066146375763632128/qfvVuHxP_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129597817169821696/TEYPbfl6_400x400.jpg"
       }
     ],
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2066146375763632128/qfvVuHxP_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2129597817169821696/TEYPbfl6_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/riyu/2026-12-09.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2066146375763632128/qfvVuHxP_400x400.jpg",
+        "archived_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "ruby-solanin",
@@ -7421,10 +7463,17 @@
         "profile_id": "1559567398227030018",
         "current_handle": "solanin_tsub2s2",
         "url": "https://x.com/solanin_tsub2s2",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2066146380125753344/9RW2t9WG_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129594983728787456/jonTZiy4_400x400.jpg"
       }
     ],
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2066146380125753344/9RW2t9WG_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2129594983728787456/jonTZiy4_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/tsubasa/2026-12-09.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2066146380125753344/9RW2t9WG_400x400.jpg",
+        "archived_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "hana",
