@@ -3518,14 +3518,21 @@
       "year": 2002
     },
     "avatar_cached_path": "assets/avatars/tengja.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2032426529817530368/7j7puqFu_400x400.jpg",
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2129908832252071936/R6bgJkUe_400x400.jpg",
     "sns": [
       {
         "platform": "x",
         "profile_id": "1606714808984010752",
         "current_handle": "Tengja__KOMA",
         "url": "https://x.com/Tengja__KOMA",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2032426529817530368/7j7puqFu_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129908832252071936/R6bgJkUe_400x400.jpg"
+      }
+    ],
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/tengja/2026-12-10.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2032426529817530368/7j7puqFu_400x400.jpg",
+        "archived_at": "2026-12-10"
       }
     ]
   },
