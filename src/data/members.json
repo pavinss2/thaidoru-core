@@ -1704,7 +1704,7 @@
         "profile_id": "2051298052280135680",
         "current_handle": "Miyu_Nox0ff",
         "url": "https://x.com/Miyu_Nox0ff",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2100210964767588352/3PKWZBkD_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2130981454649901056/9At_2ccW_400x400.jpg"
       },
       {
         "platform": "facebook",
@@ -1726,8 +1726,13 @@
       }
     ],
     "avatar_cached_path": "assets/avatars/miyu.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2100210964767588352/3PKWZBkD_400x400.jpg",
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2130981454649901056/9At_2ccW_400x400.jpg",
     "avatar_history": [
+      {
+        "path": "assets/avatars/history/miyu/2026-12-16.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2100210964767588352/3PKWZBkD_400x400.jpg",
+        "archived_at": "2026-12-16"
+      },
       {
         "path": "assets/avatars/history/miyu/2026-11-04.webp",
         "source_url": "https://pbs.twimg.com/profile_images/2064334748923936768/0w-Ax994_400x400.jpg",
@@ -2954,17 +2959,22 @@
       "year": 2003
     },
     "avatar_cached_path": "assets/avatars/satchan.webp",
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/1985964870467215360/C-8IgYF3_400x400.jpg",
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2132208481113653249/23YJeXJF_400x400.jpg",
     "sns": [
       {
         "platform": "x",
         "profile_id": "1874163895847575553",
         "current_handle": "SatchanHanami",
         "url": "https://x.com/SatchanHanami",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1985964870467215360/C-8IgYF3_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2132208481113653249/23YJeXJF_400x400.jpg"
       }
     ],
     "avatar_history": [
+      {
+        "path": "assets/avatars/history/satchan/2026-12-16.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/1985964870467215360/C-8IgYF3_400x400.jpg",
+        "archived_at": "2026-12-16"
+      },
       {
         "path": "assets/avatars/history/satchan/2026-11-04.webp",
         "source_url": null,
