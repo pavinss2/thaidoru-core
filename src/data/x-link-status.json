@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T08:55:33.447Z",
+  "checked_at": "2026-12-17T00:45:36.408Z",
   "source": "fxtwitter",
   "members": {
     "aii": {
@@ -22,10 +22,9 @@
     },
     "alice": {
       "handle": "alicemiraimirai",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2118298223177822208/YcMMmPfW_400x400.jpg",
-      "profile_detail": "@alicemiraimirai not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2118298223177822208/YcMMmPfW_400x400.jpg"
     },
     "alice-peachyou": {
       "handle": "Alicepeachyou",
@@ -41,16 +40,16 @@
     },
     "ame": {
       "handle": "ame_sorasora",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115067300030398465/WlvbtLBW_400x400.jpg",
-      "profile_detail": "@ame_sorasora not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115067300030398465/WlvbtLBW_400x400.jpg"
     },
     "ami": {
       "handle": "AMI_ZYN",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2103026787743907840/EVfSuH0x_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2103026787743907840/EVfSuH0x_400x400.jpg",
+      "profile_detail": "@AMI_ZYN not found (changed handle, suspended or deleted?)"
     },
     "amy": {
       "handle": "AmeCandyPop",
@@ -96,9 +95,10 @@
     },
     "baiyok": {
       "handle": "Baiyok_ymbm",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2111307993606426624/Vd1YwLL-_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2111307993606426624/Vd1YwLL-_400x400.jpg",
+      "profile_detail": "@Baiyok_ymbm not found (changed handle, suspended or deleted?)"
     },
     "bambiboo": {
       "handle": "bambiboo_denshi",
@@ -140,10 +140,9 @@
     },
     "best": {
       "handle": "Best_SoraSora",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115068766958792704/7nENO0wM_400x400.jpg",
-      "profile_detail": "@Best_SoraSora not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115068766958792704/7nENO0wM_400x400.jpg"
     },
     "bew": {
       "handle": "Bew_Angevil",
@@ -153,15 +152,17 @@
     },
     "biigew": {
       "handle": "biigew_denshi",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2084974015626756096/oxWftg5z_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2084974015626756096/oxWftg5z_400x400.jpg",
+      "profile_detail": "@biigew_denshi not found (changed handle, suspended or deleted?)"
     },
     "botan": {
       "handle": "botan_SVLN",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2092585943773683712/lkFG2uLu_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2092585943773683712/lkFG2uLu_400x400.jpg",
+      "profile_detail": "@botan_SVLN not found (changed handle, suspended or deleted?)"
     },
     "bowie": {
       "handle": "Bowie_Nox0ff",
@@ -214,15 +215,17 @@
     },
     "christy": {
       "handle": "cchristy_stella",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2079541194116530176/mJtQnpey_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2079541194116530176/mJtQnpey_400x400.jpg",
+      "profile_detail": "@cchristy_stella not found (changed handle, suspended or deleted?)"
     },
     "cinderella": {
       "handle": "cinn_stella",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2079537739301863424/Wg4DWKBY_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2079537739301863424/Wg4DWKBY_400x400.jpg",
+      "profile_detail": "@cinn_stella not found (changed handle, suspended or deleted?)"
     },
     "cinnamon": {
       "handle": "Cinnamon_Cmj",
@@ -268,9 +271,10 @@
     },
     "donut": {
       "handle": "donuthatobito",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2123735364078833664/X5vCFWAr_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2123735364078833664/X5vCFWAr_400x400.jpg",
+      "profile_detail": "@donuthatobito not found (changed handle, suspended or deleted?)"
     },
     "donut-candypop": {
       "handle": "Donut_CandyPop",
@@ -280,15 +284,17 @@
     },
     "donut-euphonie": {
       "handle": "donut_euphonie",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2067144074923290624/E5jgnh2m_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2067144074923290624/E5jgnh2m_400x400.jpg",
+      "profile_detail": "@donut_euphonie not found (changed handle, suspended or deleted?)"
     },
     "elffy": {
       "handle": "Elffy_Euphonie",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2067142978569945088/kvw3tINF_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2067142978569945088/kvw3tINF_400x400.jpg",
+      "profile_detail": "@Elffy_Euphonie not found (changed handle, suspended or deleted?)"
     },
     "elleelle": {
       "handle": "ellehatobito",
@@ -304,16 +310,16 @@
     },
     "eri": {
       "handle": "eri_yamiyami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2130306984557805568/vODtvx7i_400x400.jpg",
-      "profile_detail": "@eri_yamiyami not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130306984557805568/vODtvx7i_400x400.jpg"
     },
     "erin": {
       "handle": "Sumomo_Erin",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2126947321560870912/XV48HBj1_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2126947321560870912/XV48HBj1_400x400.jpg",
+      "profile_detail": "@Sumomo_Erin not found (changed handle, suspended or deleted?)"
     },
     "ever": {
       "handle": "Nekiru_EVER__",
@@ -409,10 +415,9 @@
     },
     "gracenae": {
       "handle": "Gracenae_CMJ",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115429199418920961/NXBB6vv2_400x400.jpg",
-      "profile_detail": "@Gracenae_CMJ not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115429199418920961/NXBB6vv2_400x400.jpg"
     },
     "guschan": {
       "handle": "GUSCHAN_ZYN",
@@ -422,9 +427,10 @@
     },
     "hana": {
       "handle": "solanin_hana",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2129600642977337344/4YO38WyQ_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2129600642977337344/4YO38WyQ_400x400.jpg",
+      "profile_detail": "@solanin_hana not found (changed handle, suspended or deleted?)"
     },
     "hani": {
       "handle": "Hani_Angevil",
@@ -440,10 +446,9 @@
     },
     "haru": {
       "handle": "haru_ymym",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "broken",
       "avatar_url": "https://pbs.twimg.com/profile_images/2087893317061373952/VC1pusRC_400x400.jpg",
-      "profile_detail": "@haru_ymym not found (changed handle, suspended or deleted?)",
       "avatar_detail": "HTTP 404"
     },
     "haru-raincore": {
@@ -454,9 +459,10 @@
     },
     "hiah": {
       "handle": "Mewro_H1AH",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2113332859566178304/N_tMRk4t_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2113332859566178304/N_tMRk4t_400x400.jpg",
+      "profile_detail": "@Mewro_H1AH not found (changed handle, suspended or deleted?)"
     },
     "highway": {
       "handle": "Highway_Seishin",
@@ -515,17 +521,15 @@
     },
     "jan": {
       "handle": "janyamiyami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2130303355268521984/m42AOQPx_400x400.jpg",
-      "profile_detail": "@janyamiyami not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130303355268521984/m42AOQPx_400x400.jpg"
     },
     "jasmine": {
       "handle": "jasmine_dream0n",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "broken",
       "avatar_url": "https://pbs.twimg.com/profile_images/2100208313673928705/Z9aMlkwX_400x400.jpg",
-      "profile_detail": "@jasmine_dream0n not found (changed handle, suspended or deleted?)",
       "avatar_detail": "HTTP 404"
     },
     "jay": {
@@ -548,10 +552,9 @@
     },
     "jennie": {
       "handle": "Jennie_sorasora",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115077207664242688/34khGKsO_400x400.jpg",
-      "profile_detail": "@Jennie_sorasora not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115077207664242688/34khGKsO_400x400.jpg"
     },
     "jinjin": {
       "handle": "jinjinpeachyou_",
@@ -603,10 +606,9 @@
     },
     "kartun": {
       "handle": "kartun_mirai",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2118299936911708161/rsKNtmZR_400x400.jpg",
-      "profile_detail": "@kartun_mirai not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2118299936911708161/rsKNtmZR_400x400.jpg"
     },
     "khongkwan": {
       "handle": "Khongkwan_CMJ",
@@ -646,10 +648,9 @@
     },
     "kwang": {
       "handle": "kwang_yamiyami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2130303077207175168/C7WNySv7_400x400.jpg",
-      "profile_detail": "@kwang_yamiyami not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130303077207175168/C7WNySv7_400x400.jpg"
     },
     "kwankaw": {
       "handle": "Kwankaw_viinx",
@@ -671,10 +672,9 @@
     },
     "lilin": {
       "handle": "Lilin_SoraSora",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115069237895327745/CTBsEtIw_400x400.jpg",
-      "profile_detail": "@Lilin_SoraSora not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115069237895327745/CTBsEtIw_400x400.jpg"
     },
     "linlin": {
       "handle": "LinLinNyZas",
@@ -769,9 +769,10 @@
     },
     "mewyu": {
       "handle": "mewyu_nikko",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2113242251166203904/YzwexTFQ_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2113242251166203904/YzwexTFQ_400x400.jpg",
+      "profile_detail": "@mewyu_nikko not found (changed handle, suspended or deleted?)"
     },
     "mhaymhey": {
       "handle": "MhayMhey_Stella",
@@ -781,10 +782,9 @@
     },
     "mickey": {
       "handle": "mickey_mrmr",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2118300836749283328/w71qEtnI_400x400.jpg",
-      "profile_detail": "@mickey_mrmr not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2118300836749283328/w71qEtnI_400x400.jpg"
     },
     "mickey-sn": {
       "handle": "mickey_STRN",
@@ -830,9 +830,10 @@
     },
     "mimii": {
       "handle": "mimii_ymbm",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2111311441706029057/mZUSDDnk_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2111311441706029057/mZUSDDnk_400x400.jpg",
+      "profile_detail": "@mimii_ymbm not found (changed handle, suspended or deleted?)"
     },
     "minah": {
       "handle": "Minah_IKINARI",
@@ -848,10 +849,9 @@
     },
     "minmin": {
       "handle": "Minmin_SoraSora",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115069130412097536/7JRHpUqQ_400x400.jpg",
-      "profile_detail": "@Minmin_SoraSora not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115069130412097536/7JRHpUqQ_400x400.jpg"
     },
     "minnie": {
       "handle": "MinnieLUMINUS",
@@ -861,9 +861,10 @@
     },
     "minnie-ikinari": {
       "handle": "Minnie_IKINARI",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2102022600671318016/u45bA2ai_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2102022600671318016/u45bA2ai_400x400.jpg",
+      "profile_detail": "@Minnie_IKINARI not found (changed handle, suspended or deleted?)"
     },
     "mint": {
       "handle": "MintTGG",
@@ -873,9 +874,10 @@
     },
     "mio": {
       "handle": "mio_SVLN",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2092567776384999424/CBSANcXc_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2092567776384999424/CBSANcXc_400x400.jpg",
+      "profile_detail": "@mio_SVLN not found (changed handle, suspended or deleted?)"
     },
     "miu": {
       "handle": "MiuLUMINUS",
@@ -910,9 +912,10 @@
     },
     "mobile": {
       "handle": "mobilehatobito",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2123733310858035200/Rr3X9eUp_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2123733310858035200/Rr3X9eUp_400x400.jpg",
+      "profile_detail": "@mobilehatobito not found (changed handle, suspended or deleted?)"
     },
     "moji": {
       "handle": "MojiLUMINUS",
@@ -934,9 +937,10 @@
     },
     "monie": {
       "handle": "Monie_ymbm",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2111306497477189632/IA8uBb8M_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2111306497477189632/IA8uBb8M_400x400.jpg",
+      "profile_detail": "@Monie_ymbm not found (changed handle, suspended or deleted?)"
     },
     "mooping": {
       "handle": "mooping_amdr",
@@ -946,9 +950,10 @@
     },
     "morfor": {
       "handle": "Morfor_ymbm",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2111307415627153408/a3YzA9cr_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2111307415627153408/a3YzA9cr_400x400.jpg",
+      "profile_detail": "@Morfor_ymbm not found (changed handle, suspended or deleted?)"
     },
     "moya": {
       "handle": "moya_dream0n",
@@ -970,9 +975,10 @@
     },
     "nabi": {
       "handle": "Mewro_NAB2",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2113259378182967296/DYPXNFUr_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2113259378182967296/DYPXNFUr_400x400.jpg",
+      "profile_detail": "@Mewro_NAB2 not found (changed handle, suspended or deleted?)"
     },
     "nadear": {
       "handle": "Nadear_CMJ",
@@ -982,9 +988,10 @@
     },
     "namfah": {
       "handle": "Sumomo_Namfah",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2126974245012209664/AS-hb4ax_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2126974245012209664/AS-hb4ax_400x400.jpg",
+      "profile_detail": "@Sumomo_Namfah not found (changed handle, suspended or deleted?)"
     },
     "nana": {
       "handle": "nanapeachyou",
@@ -1042,16 +1049,16 @@
     },
     "nisa": {
       "handle": "Nisa_miraimirai",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2118298546562842624/ud3IEFnT_400x400.jpg",
-      "profile_detail": "@Nisa_miraimirai not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2118298546562842624/ud3IEFnT_400x400.jpg"
     },
     "noei-noey": {
       "handle": "Noeinoey_ymbm",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2111307872420450304/46b-VQsK_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2111307872420450304/46b-VQsK_400x400.jpg",
+      "profile_detail": "@Noeinoey_ymbm not found (changed handle, suspended or deleted?)"
     },
     "noojaa": {
       "handle": "noojaa_stella",
@@ -1061,10 +1068,9 @@
     },
     "nori": {
       "handle": "nori_yamiyami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2130304292137639936/9sw1D9pR_400x400.jpg",
-      "profile_detail": "@nori_yamiyami not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130304292137639936/9sw1D9pR_400x400.jpg"
     },
     "notepleng": {
       "handle": "notepg_nekopon",
@@ -1080,10 +1086,9 @@
     },
     "oum": {
       "handle": "Oum_SoraSora",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115066685095055360/r1Opx56Q_400x400.jpg",
-      "profile_detail": "@Oum_SoraSora not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115066685095055360/r1Opx56Q_400x400.jpg"
     },
     "palmmy": {
       "handle": "Plammy_CandyPop",
@@ -1099,9 +1104,10 @@
     },
     "pammy": {
       "handle": "Pammy_Euphonie",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2067144249758613504/iJGqVrQd_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2067144249758613504/iJGqVrQd_400x400.jpg",
+      "profile_detail": "@Pammy_Euphonie not found (changed handle, suspended or deleted?)"
     },
     "patchy": {
       "handle": "patchy_amdr",
@@ -1123,9 +1129,10 @@
     },
     "petpet": {
       "handle": "petpet_euphonie",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2067144776789688320/XZ0rNorC_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2067144776789688320/XZ0rNorC_400x400.jpg",
+      "profile_detail": "@petpet_euphonie not found (changed handle, suspended or deleted?)"
     },
     "pew": {
       "handle": "PewNyZas",
@@ -1141,17 +1148,15 @@
     },
     "pin": {
       "handle": "Pin_SoraSora",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2115069849135419392/MF6YEVR5_400x400.jpg",
-      "profile_detail": "@Pin_SoraSora not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2115069849135419392/MF6YEVR5_400x400.jpg"
     },
     "pixels": {
       "handle": "pixels_mirai",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2123829464811659264/GdhTHOVB_400x400.jpg",
-      "profile_detail": "@pixels_mirai not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2123829464811659264/GdhTHOVB_400x400.jpg"
     },
     "pleng": {
       "handle": "Pleng_CandyPop",
@@ -1173,9 +1178,10 @@
     },
     "porpor": {
       "handle": "Porpor_Euphonie",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2067143022052261888/-m99755D_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2067143022052261888/-m99755D_400x400.jpg",
+      "profile_detail": "@Porpor_Euphonie not found (changed handle, suspended or deleted?)"
     },
     "porro": {
       "handle": "porrostarrynite",
@@ -1191,10 +1197,9 @@
     },
     "praew": {
       "handle": "praew_yamiyami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "broken",
       "avatar_url": "https://pbs.twimg.com/profile_images/2087889389905215488/7Wy5AzEa_400x400.jpg",
-      "profile_detail": "@praew_yamiyami not found (changed handle, suspended or deleted?)",
       "avatar_detail": "HTTP 404"
     },
     "praewpraw": {
@@ -1223,10 +1228,9 @@
     },
     "punch": {
       "handle": "punch_yamiyami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2130307309498986496/g6RZOgjh_400x400.jpg",
-      "profile_detail": "@punch_yamiyami not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130307309498986496/g6RZOgjh_400x400.jpg"
     },
     "punchi": {
       "handle": "punchi_stella",
@@ -1254,9 +1258,10 @@
     },
     "riko": {
       "handle": "Riko_Seishin",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2117235678283194368/aj78uJsh_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2117235678283194368/aj78uJsh_400x400.jpg",
+      "profile_detail": "@Riko_Seishin not found (changed handle, suspended or deleted?)"
     },
     "riko-h7kd": {
       "handle": "H7KD_riko",
@@ -1272,9 +1277,10 @@
     },
     "riri": {
       "handle": "riri_SVLN",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2092583047124418561/G5x8uHev_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2092583047124418561/G5x8uHev_400x400.jpg",
+      "profile_detail": "@riri_SVLN not found (changed handle, suspended or deleted?)"
     },
     "riyu": {
       "handle": "solanin_riyu",
@@ -1296,9 +1302,10 @@
     },
     "ruby-h7kd": {
       "handle": "H7KD_ruby",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2126681931601600512/m6DdbHx6_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2126681931601600512/m6DdbHx6_400x400.jpg",
+      "profile_detail": "@H7KD_ruby not found (changed handle, suspended or deleted?)"
     },
     "ruby-solanin": {
       "handle": "solanin_ruby",
@@ -1309,10 +1316,9 @@
     },
     "sai": {
       "handle": "sai_miraimirai",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2118297887193063424/gvi6NHUO_400x400.jpg",
-      "profile_detail": "@sai_miraimirai not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2118297887193063424/gvi6NHUO_400x400.jpg"
     },
     "saki": {
       "handle": "SAKI_AKRO",
@@ -1346,9 +1352,10 @@
     },
     "shion": {
       "handle": "Shion_IKINARI",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2102056024618516480/DblZu9yY_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2102056024618516480/DblZu9yY_400x400.jpg",
+      "profile_detail": "@Shion_IKINARI not found (changed handle, suspended or deleted?)"
     },
     "smild": {
       "handle": "SmildLUMINUS",
@@ -1389,9 +1396,10 @@
     },
     "taepoy": {
       "handle": "Taepoypeachyou",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2122316987967963136/UIs6ZNQ2_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2122316987967963136/UIs6ZNQ2_400x400.jpg",
+      "profile_detail": "@Taepoypeachyou not found (changed handle, suspended or deleted?)"
     },
     "tangkwa": {
       "handle": "tangkwa_nikko",
@@ -1425,10 +1433,9 @@
     },
     "tonliw": {
       "handle": "tonliw_yamiyami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2130302659181817856/OPc2Ukup_400x400.jpg",
-      "profile_detail": "@tonliw_yamiyami not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130302659181817856/OPc2Ukup_400x400.jpg"
     },
     "tormai": {
       "handle": "Tormai_ymbm",
@@ -1475,10 +1482,9 @@
     },
     "xiu-zhen": {
       "handle": "xiuzhen_yami",
-      "profile": "not_found",
+      "profile": "ok",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2130303031912841216/lhva0KHC_400x400.jpg",
-      "profile_detail": "@xiuzhen_yami not found (changed handle, suspended or deleted?)"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130303031912841216/lhva0KHC_400x400.jpg"
     },
     "xixia": {
       "handle": "Xixia_AKRO",
@@ -1506,9 +1512,10 @@
     },
     "yiwha": {
       "handle": "Yiwha_Nox0ff",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2100221465077620737/ylFQt9hU_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2100221465077620737/ylFQt9hU_400x400.jpg",
+      "profile_detail": "@Yiwha_Nox0ff not found (changed handle, suspended or deleted?)"
     },
     "yogurt": {
       "handle": "Yogurt_Angevil",
@@ -1525,9 +1532,10 @@
     },
     "yosei": {
       "handle": "Sumomo_Yosei",
-      "profile": "ok",
+      "profile": "not_found",
       "avatar": "ok",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2126948936690847744/52iukvp0_400x400.jpg"
+      "avatar_url": "https://pbs.twimg.com/profile_images/2126948936690847744/52iukvp0_400x400.jpg",
+      "profile_detail": "@Sumomo_Yosei not found (changed handle, suspended or deleted?)"
     },
     "yuchan": {
       "handle": "yuchan_viinx",
