@@ -8236,7 +8236,7 @@
         "profile_id": "1719918038131343360",
         "current_handle": "Donut_CandyPop",
         "url": "https://x.com/Donut_CandyPop",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2124463109041717248/JFLhEE-M_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2135965462626443264/Ki9ZnLD0_400x400.jpg"
       },
       {
         "platform": "instagram",
@@ -8245,7 +8245,14 @@
         "url": "https://www.instagram.com/twonutvvs_"
       }
     ],
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2124463109041717248/JFLhEE-M_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2135965462626443264/Ki9ZnLD0_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/donut-candypop/2026-12-25.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2124463109041717248/JFLhEE-M_400x400.jpg",
+        "archived_at": "2026-12-25"
+      }
+    ]
   },
   {
     "id": "amy",
