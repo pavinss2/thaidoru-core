@@ -8626,10 +8626,17 @@
         "profile_id": "2037205541395767296",
         "current_handle": "MonetNyZas",
         "url": "https://x.com/MonetNyZas",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2057809828458991616/3J5uu8tf_400x400.jpg"
+        "avatar_url": "https://pbs.twimg.com/profile_images/2136092717667262464/JWg-nXjA_400x400.jpg"
       }
     ],
-    "avatar_source_url": "https://pbs.twimg.com/profile_images/2057809828458991616/3J5uu8tf_400x400.jpg"
+    "avatar_source_url": "https://pbs.twimg.com/profile_images/2136092717667262464/JWg-nXjA_400x400.jpg",
+    "avatar_history": [
+      {
+        "path": "assets/avatars/history/monet/2026-12-29.webp",
+        "source_url": "https://pbs.twimg.com/profile_images/2057809828458991616/3J5uu8tf_400x400.jpg",
+        "archived_at": "2026-12-29"
+      }
+    ]
   },
   {
     "id": "linlin",
